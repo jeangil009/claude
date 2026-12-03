@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "blender": {
+      "command": "uvx",
+      "args": ["mcp-for-blender"]
+    },
+    "freecad": {
+      "command": "uvx",
+      "args": ["freecad-mcp"]
+    },
+    "sketchup": {
+      "command": "uvx",
+      "args": ["sketchup-mcp"]
+    },
+    "autocad": {
+      "command": "uvx",
+      "args": ["--from", "autocad-mcp-pro[com,pdf,office]==1.8.0", "autocad-mcp"],
+      "env": {
+        "AUTOCAD_MCP_BACKEND": "auto",
+        "ALLOWED_PATHS": "C:\\Users\\TU_USUARIO\\Documents\\AutoCAD-pruebas",
+        "DISCOVERY_MODE": "search"
+      }
+    }
+  }
+}
