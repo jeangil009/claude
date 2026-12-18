@@ -1,0 +1,4 @@
+build/
+.hyperframes/
+*.wav
+out/*.mp4

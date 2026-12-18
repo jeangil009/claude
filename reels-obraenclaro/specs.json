@@ -1,0 +1,2574 @@
+{
+ "fmt": {
+  "chat": {
+   "dur": 9,
+   "t": {
+    "bub": [
+     1.8,
+     3.3,
+     4.8
+    ],
+    "punch": 6.0,
+    "end": 6.8
+   },
+   "cuts": [
+    1.8,
+    3.3,
+    4.8
+   ],
+   "dings": [
+    6.0
+   ],
+   "end": 6.8
+  },
+  "costo": {
+   "dur": 9,
+   "t": {
+    "rows": [
+     1.7,
+     2.5,
+     3.3
+    ],
+    "cnt0": 4.0,
+    "cnt1": 5.9,
+    "tag": 6.2
+   },
+   "cuts": [
+    1.7,
+    4.0
+   ],
+   "dings": [
+    5.9
+   ],
+   "end": 6.2
+  },
+  "error": {
+   "dur": 9,
+   "t": {
+    "doc": [
+     0.5,
+     0.8,
+     1.1,
+     1.4
+    ],
+    "cd": 2.2,
+    "reveal": 5.0,
+    "end": 6.9
+   },
+   "cuts": [
+    2.2,
+    5.0
+   ],
+   "dings": [
+    5.1
+   ],
+   "end": 6.9
+  },
+  "prompt": {
+   "dur": 12,
+   "t": {
+    "doc": 2.0,
+    "chat": 4.4,
+    "typeEnd": 7.2,
+    "resp": [
+     7.6,
+     8.2,
+     8.8
+    ],
+    "hl": 9.2,
+    "end": 9.7
+   },
+   "cuts": [
+    2.0,
+    4.4,
+    7.6
+   ],
+   "dings": [
+    9.2
+   ],
+   "end": 9.7
+  },
+  "lista": {
+   "dur": 9,
+   "t": {
+    "items": [
+     1.9,
+     3.5,
+     5.1
+    ],
+    "end": 6.5
+   },
+   "cuts": [
+    1.9,
+    3.5,
+    5.1
+   ],
+   "dings": [
+    5.5
+   ],
+   "end": 6.5
+  }
+ },
+ "reels": [
+  {
+   "id": "h01",
+   "fmt": "chat",
+   "topic": "El cliente: «es un cambio pequeñito»",
+   "spec": {
+    "pov": "POV: el cliente dice *«es un cambio pequeñito»*",
+    "chat": [
+     {
+      "side": "l",
+      "who": "cliente",
+      "t": "Solo hay que mover una pared"
+     },
+     {
+      "side": "r",
+      "who": "residente",
+      "t": "¿La de carga?"
+     },
+     {
+      "side": "l",
+      "who": "cliente",
+      "t": "Esa misma"
+     }
+    ],
+    "punch": "PEQUEÑITO = +3 SEMANAS",
+    "fmt": "chat",
+    "t": {
+     "bub": [
+      1.8,
+      3.3,
+      4.8
+     ],
+     "punch": 6.0,
+     "end": 6.8
+    }
+   },
+   "caption": "El cliente: «es un cambio pequeñito». Situación genérica de obra, para reír y compartir.\n\nEtiqueta al colega que vivió esto 👇\n\n#vidadeingeniero #obraenclaro #residentedeobra #ingenieriacivil #construccion",
+   "day": 1,
+   "slot": "07:30",
+   "order": 1,
+   "dur": 9,
+   "t": {
+    "bub": [
+     1.8,
+     3.3,
+     4.8
+    ],
+    "punch": 6.0,
+    "end": 6.8
+   }
+  },
+  {
+   "id": "e01",
+   "fmt": "error",
+   "topic": "Cuadro de áreas con suma incorrecta",
+   "spec": {
+    "title": "CUADRO DE ÁREAS",
+    "lines": [
+     "Sala 4.00 × 5.00 = 20.00 m²",
+     "Cocina 3.00 × 3.50 = 10.50 m²",
+     "Baño 2.00 × 2.50 = 5.00 m²",
+     "Total = 36.50 m²"
+    ],
+    "answer": 3,
+    "expl": "20 + 10.5 + 5 = *35.50 m²*. Un décimo mal sumado y el piso sale corto.",
+    "fmt": "error",
+    "t": {
+     "doc": [
+      0.5,
+      0.8,
+      1.1,
+      1.4
+     ],
+     "cd": 2.2,
+     "reveal": 5.0,
+     "end": 6.9
+    }
+   },
+   "caption": "¿Dónde está el error? Documento de ejemplo: Cuadro de áreas.\n\nComenta la letra (A, B, C o D) antes de que termine el reel 👇\n\nLa respuesta está al final del video.\n\nDocumento de ejemplo.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 1,
+   "slot": "12:30",
+   "order": 2,
+   "dur": 9,
+   "t": {
+    "doc": [
+     0.5,
+     0.8,
+     1.1,
+     1.4
+    ],
+    "cd": 2.2,
+    "reveal": 5.0,
+    "end": 6.9
+   }
+  },
+  {
+   "id": "p01",
+   "fmt": "prompt",
+   "topic": "Revisar un pliego: plazos y penalidades",
+   "spec": {
+    "hook": "ESTE PROMPT REVISA UN PLIEGO EN 30 SEGUNDOS",
+    "doctitle": "PLIEGO",
+    "doc": [
+     "Plazo: 120 días calendario.",
+     "Aviso de atraso: dentro de 3 días.",
+     "Penalidad: 0.5% por día de atraso.",
+     "Entrega parcial: sin pago adelantado.",
+     "Discrepancias: prevalece el pliego."
+    ],
+    "prompt": "Lee este pliego y dime: plazos de aviso, penalidades y cláusulas que me pongan en riesgo. Responde en lista corta.",
+    "resp": [
+     "Aviso de atraso: solo *3 días*",
+     "Multa 0.5% diaria, sin tope",
+     "Sin pago adelantado en parciales"
+    ],
+    "hl": 0,
+    "fmt": "prompt",
+    "t": {
+     "doc": 2.0,
+     "chat": 4.4,
+     "typeEnd": 7.2,
+     "resp": [
+      7.6,
+      8.2,
+      8.8
+     ],
+     "hl": 9.2,
+     "end": 9.7
+    }
+   },
+   "caption": "Este prompt revisa un pliego en 30 segundos.\n\nPrompt para copiar:\nActúa como ingeniero de contratos. Voy a pegar un pliego.\nDime:\n1) Plazos de aviso y notificación.\n2) Penalidades y cómo se calculan.\n3) Cláusulas que me pongan en riesgo.\nResponde en lista corta y cita el texto de cada punto. No inventes datos.\n\nLa IA ayuda a revisar; la decisión es tuya.\n\n¿Qué documento quieres que revisemos con IA?\n\nDocumento de ejemplo.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 1,
+   "slot": "19:00",
+   "order": 3,
+   "dur": 12,
+   "t": {
+    "doc": 2.0,
+    "chat": 4.4,
+    "typeEnd": 7.2,
+    "resp": [
+     7.6,
+     8.2,
+     8.8
+    ],
+    "hl": 9.2,
+    "end": 9.7
+   }
+  },
+  {
+   "id": "c01",
+   "fmt": "costo",
+   "topic": "Espesor invertido en un pedido de concreto",
+   "spec": {
+    "hook": "UNOS NÚMEROS INVERTIDOS",
+    "sub": "Losa de ejemplo 9.0 × 6.0 m, espesor 0.12 m.",
+    "rows": [
+     {
+      "l": "Pedido correcto",
+      "v": "6.48 m³"
+     },
+     {
+      "l": "Pedido con 0.21",
+      "v": "11.34 m³",
+      "bad": true
+     },
+     {
+      "l": "Sobra 4.86 m³ × US$ 150",
+      "v": "= US$ 729"
+     }
+    ],
+    "total": 729,
+    "unit": "US$",
+    "dec": 0,
+    "tag": "MIDE DOS VECES. PIDE UNA.",
+    "clabel": "CONCRETO QUE SOBRA",
+    "fmt": "costo",
+    "t": {
+     "rows": [
+      1.7,
+      2.5,
+      3.3
+     ],
+     "cnt0": 4.0,
+     "cnt1": 5.9,
+     "tag": 6.2
+    }
+   },
+   "caption": "Unos números invertidos. Cuenta de ejemplo: US$ 729.\n\n¿Cuál fue el error de números más caro que viste en obra?\n\nCifras y precios de ejemplo; usa los de tu contrato.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #presupuestos",
+   "day": 2,
+   "slot": "07:30",
+   "order": 4,
+   "dur": 9,
+   "t": {
+    "rows": [
+     1.7,
+     2.5,
+     3.3
+    ],
+    "cnt0": 4.0,
+    "cnt1": 5.9,
+    "tag": 6.2
+   }
+  },
+  {
+   "id": "l01",
+   "fmt": "lista",
+   "topic": "Órdenes verbales",
+   "spec": {
+    "hook": "3 FRASES QUE NUNCA ACEPTES POR WHATSAPP",
+    "items": [
+     {
+      "t": "«Hazlo así, luego lo formalizamos»",
+      "s": "Pide la orden por escrito"
+     },
+     {
+      "t": "«Es un ajuste menor»",
+      "s": "Menor para quién: pide el costo"
+     },
+     {
+      "t": "«Eso ya estaba incluido»",
+      "s": "Pide la cláusula, no la opinión"
+     }
+    ],
+    "fmt": "lista",
+    "t": {
+     "items": [
+      1.9,
+      3.5,
+      5.1
+     ],
+     "end": 6.5
+    }
+   },
+   "caption": "3 frases que nunca aceptes por whatsapp.\n\n1. «Hazlo así, luego lo formalizamos» — Pide la orden por escrito\n2. «Es un ajuste menor» — Menor para quién: pide el costo\n3. «Eso ya estaba incluido» — Pide la cláusula, no la opinión\n\nGuárdalo y mándaselo a tu residente.\n\n¿Cuál agregarías tú?\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 2,
+   "slot": "12:30",
+   "order": 5,
+   "dur": 9,
+   "t": {
+    "items": [
+     1.9,
+     3.5,
+     5.1
+    ],
+    "end": 6.5
+   }
+  },
+  {
+   "id": "e02",
+   "fmt": "error",
+   "topic": "Volumen de 8 zapatas mal multiplicado",
+   "spec": {
+    "title": "CONCRETO · ZAPATAS",
+    "lines": [
+     "Zapata 1.20 × 1.20 × 0.40",
+     "Una zapata = 0.576 m³",
+     "8 zapatas = 5.76 m³",
+     "Pedir +5% = 6.05 m³"
+    ],
+    "answer": 2,
+    "expl": "8 × 0.576 = *4.608 m³*, no 5.76. Estabas pidiendo para 10 zapatas.",
+    "fmt": "error",
+    "t": {
+     "doc": [
+      0.5,
+      0.8,
+      1.1,
+      1.4
+     ],
+     "cd": 2.2,
+     "reveal": 5.0,
+     "end": 6.9
+    }
+   },
+   "caption": "¿Dónde está el error? Documento de ejemplo: Concreto · zapatas.\n\nComenta la letra (A, B, C o D) antes de que termine el reel 👇\n\nLa respuesta está al final del video.\n\nDocumento de ejemplo.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 2,
+   "slot": "19:00",
+   "order": 6,
+   "dur": 9,
+   "t": {
+    "doc": [
+     0.5,
+     0.8,
+     1.1,
+     1.4
+    ],
+    "cd": 2.2,
+    "reveal": 5.0,
+    "end": 6.9
+   }
+  },
+  {
+   "id": "p02",
+   "fmt": "prompt",
+   "topic": "Cronograma con lógica rota",
+   "spec": {
+    "hook": "LA IA ENCUENTRA ERRORES EN TU CRONOGRAMA",
+    "doctitle": "CRONOGRAMA",
+    "doc": [
+     "Act.1 Excavación · 5 d · inicio 1",
+     "Act.2 Cimientos · 7 d · inicio 4",
+     "Act.3 Columnas · 10 d · inicio 11",
+     "Act.4 Losa · 8 d · inicio 19",
+     "Holgura total: 0 días en todas"
+    ],
+    "prompt": "Revisa este cronograma: dependencias rotas, actividades sin holgura y fechas que no cuadran. Dame los 3 riesgos mayores.",
+    "resp": [
+     "Cimientos (día 4) pisan la excavación",
+     "Losa (día 19) pisa las columnas",
+     "Holgura 0: cualquier atraso pesa"
+    ],
+    "hl": 0,
+    "fmt": "prompt",
+    "t": {
+     "doc": 2.0,
+     "chat": 4.4,
+     "typeEnd": 7.2,
+     "resp": [
+      7.6,
+      8.2,
+      8.8
+     ],
+     "hl": 9.2,
+     "end": 9.7
+    }
+   },
+   "caption": "La ia encuentra errores en tu cronograma.\n\nPrompt para copiar:\nActúa como planificador de obra. Te paso un cronograma con actividades, duraciones y fechas de inicio.\nRevisa:\n1) Dependencias rotas (una actividad empieza antes de que termine su predecesora).\n2) Actividades sin holgura.\n3) Fechas que no cuadran con la duración.\nDame los 3 riesgos mayores y cómo corregirlos. Si falta un dato, pregúntalo.\n\nLa IA ayuda a revisar; la decisión es tuya.\n\n¿Quieres que revisemos un cronograma completo?\n\nDocumento de ejemplo.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 3,
+   "slot": "07:30",
+   "order": 7,
+   "dur": 12,
+   "t": {
+    "doc": 2.0,
+    "chat": 4.4,
+    "typeEnd": 7.2,
+    "resp": [
+     7.6,
+     8.2,
+     8.8
+    ],
+    "hl": 9.2,
+    "end": 9.7
+   }
+  },
+  {
+   "id": "c02",
+   "fmt": "costo",
+   "topic": "Desperdicio de acero: plan 5% vs real 12%",
+   "spec": {
+    "hook": "7 PUNTOS DE DESPERDICIO",
+    "sub": "Acero de ejemplo: 8,000 kg. US$ 1.20 por kg.",
+    "rows": [
+     {
+      "l": "Plan: 5% desperdicio",
+      "v": "400 kg"
+     },
+     {
+      "l": "Real: 12% desperdicio",
+      "v": "960 kg",
+      "bad": true
+     },
+     {
+      "l": "Extra 560 kg × US$ 1.20",
+      "v": "= US$ 672"
+     }
+    ],
+    "total": 672,
+    "unit": "US$",
+    "dec": 0,
+    "tag": "CORTA CON PLAN, NO A OJO.",
+    "clabel": "ACERO QUE SE VA",
+    "fmt": "costo",
+    "t": {
+     "rows": [
+      1.7,
+      2.5,
+      3.3
+     ],
+     "cnt0": 4.0,
+     "cnt1": 5.9,
+     "tag": 6.2
+    }
+   },
+   "caption": "7 puntos de desperdicio. Cuenta de ejemplo: US$ 672.\n\n¿Cuánto desperdicio de acero es normal en tus obras?\n\nCifras y precios de ejemplo; usa los de tu contrato.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #presupuestos",
+   "day": 3,
+   "slot": "12:30",
+   "order": 8,
+   "dur": 9,
+   "t": {
+    "rows": [
+     1.7,
+     2.5,
+     3.3
+    ],
+    "cnt0": 4.0,
+    "cnt1": 5.9,
+    "tag": 6.2
+   }
+  },
+  {
+   "id": "l02",
+   "fmt": "lista",
+   "topic": "Datos mínimos de un acta",
+   "spec": {
+    "hook": "3 DATOS QUE TODA ACTA DEBE TENER",
+    "items": [
+     {
+      "t": "Qué se decidió",
+      "s": "Una frase, sin ambigüedad"
+     },
+     {
+      "t": "Quién responde",
+      "s": "Un nombre, no «el equipo»"
+     },
+     {
+      "t": "Para cuándo",
+      "s": "Fecha exacta, no «pronto»"
+     }
+    ],
+    "fmt": "lista",
+    "t": {
+     "items": [
+      1.9,
+      3.5,
+      5.1
+     ],
+     "end": 6.5
+    }
+   },
+   "caption": "3 datos que toda acta debe tener.\n\n1. Qué se decidió — Una frase, sin ambigüedad\n2. Quién responde — Un nombre, no «el equipo»\n3. Para cuándo — Fecha exacta, no «pronto»\n\nGuárdalo y mándaselo a tu residente.\n\n¿Cuál agregarías tú?\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 3,
+   "slot": "19:00",
+   "order": 9,
+   "dur": 9,
+   "t": {
+    "items": [
+     1.9,
+     3.5,
+     5.1
+    ],
+    "end": 6.5
+   }
+  },
+  {
+   "id": "h02",
+   "fmt": "chat",
+   "topic": "El proveedor: «llega mañana»",
+   "spec": {
+    "pov": "El proveedor: *«llega mañana»*",
+    "chat": [
+     {
+      "side": "r",
+      "who": "residente",
+      "t": "¿Mañana mañana?"
+     },
+     {
+      "side": "l",
+      "who": "proveedor",
+      "t": "Mañana... de alguna semana"
+     },
+     {
+      "side": "r",
+      "who": "residente",
+      "t": "Anoto: llega mañana"
+     }
+    ],
+    "punch": "MAÑANA NO ES UNA FECHA",
+    "fmt": "chat",
+    "t": {
+     "bub": [
+      1.8,
+      3.3,
+      4.8
+     ],
+     "punch": 6.0,
+     "end": 6.8
+    }
+   },
+   "caption": "El proveedor: «llega mañana». Situación genérica de obra, para reír y compartir.\n\nEtiqueta al colega que vivió esto 👇\n\n#vidadeingeniero #obraenclaro #residentedeobra #ingenieriacivil #construccion",
+   "day": 4,
+   "slot": "07:30",
+   "order": 10,
+   "dur": 9,
+   "t": {
+    "bub": [
+     1.8,
+     3.3,
+     4.8
+    ],
+    "punch": 6.0,
+    "end": 6.8
+   }
+  },
+  {
+   "id": "p03",
+   "fmt": "prompt",
+   "topic": "Cuenta de avance vs cantidades medidas",
+   "spec": {
+    "hook": "ESTE PROMPT CAZA COBROS SIN RESPALDO",
+    "doctitle": "CUENTA DE AVANCE",
+    "doc": [
+     "Muro de bloque · contrato 200 m²",
+     "Cobrado acumulado: 180 m²",
+     "Medido en obra: 150 m²",
+     "Repello · contrato 400 m²",
+     "Cobrado: 0 m² · Medido: 60 m²"
+    ],
+    "prompt": "Compara lo cobrado con lo medido por partida y marca las partidas que cobran más de lo ejecutado. Tabla breve.",
+    "resp": [
+     "Muro: cobrado 180, medido 150",
+     "Exceso: *30 m²* sin respaldo",
+     "Repello: ejecutado y sin cobrar"
+    ],
+    "hl": 1,
+    "fmt": "prompt",
+    "t": {
+     "doc": 2.0,
+     "chat": 4.4,
+     "typeEnd": 7.2,
+     "resp": [
+      7.6,
+      8.2,
+      8.8
+     ],
+     "hl": 9.2,
+     "end": 9.7
+    }
+   },
+   "caption": "Este prompt caza cobros sin respaldo.\n\nPrompt para copiar:\nActúa como ingeniero de costos. Te paso una cuenta de avance y las cantidades medidas en obra, por partida.\nHaz una tabla breve con: partida, contratado, cobrado, medido y diferencia.\nMarca las partidas donde lo cobrado supera lo medido y las que están ejecutadas pero sin cobrar.\nNo supongas cantidades: si falta una, dilo.\n\nLa IA ayuda a revisar; la decisión es tuya.\n\n¿Con qué cuenta de avance quieres probarlo?\n\nDocumento de ejemplo.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 4,
+   "slot": "12:30",
+   "order": 11,
+   "dur": 12,
+   "t": {
+    "doc": 2.0,
+    "chat": 4.4,
+    "typeEnd": 7.2,
+    "resp": [
+     7.6,
+     8.2,
+     8.8
+    ],
+    "hl": 9.2,
+    "end": 9.7
+   }
+  },
+  {
+   "id": "c03",
+   "fmt": "costo",
+   "topic": "Multa diaria por atraso (cláusula de ejemplo)",
+   "spec": {
+    "hook": "15 DÍAS DE ATRASO",
+    "sub": "Cláusula de EJEMPLO. Tu contrato manda.",
+    "rows": [
+     {
+      "l": "Contrato de ejemplo",
+      "v": "US$ 400,000"
+     },
+     {
+      "l": "Multa ejemplo 0.1% / día",
+      "v": "US$ 400"
+     },
+     {
+      "l": "Atraso",
+      "v": "15 días",
+      "bad": true
+     }
+    ],
+    "total": 6000,
+    "unit": "US$",
+    "dec": 0,
+    "tag": "EL CRONOGRAMA TAMBIÉN SE CUIDA.",
+    "clabel": "MULTA DE EJEMPLO",
+    "fmt": "costo",
+    "t": {
+     "rows": [
+      1.7,
+      2.5,
+      3.3
+     ],
+     "cnt0": 4.0,
+     "cnt1": 5.9,
+     "tag": 6.2
+    }
+   },
+   "caption": "15 días de atraso. Cuenta de ejemplo: US$ 6,000.\n\n¿Cómo llevas el control de plazos en tus contratos?\n\nCifras y precios de ejemplo; usa los de tu contrato.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #presupuestos",
+   "day": 4,
+   "slot": "19:00",
+   "order": 12,
+   "dur": 9,
+   "t": {
+    "rows": [
+     1.7,
+     2.5,
+     3.3
+    ],
+    "cnt0": 4.0,
+    "cnt1": 5.9,
+    "tag": 6.2
+   }
+  },
+  {
+   "id": "l03",
+   "fmt": "lista",
+   "topic": "Revisión de una cuenta de avance",
+   "spec": {
+    "hook": "ANTES DE FIRMAR UNA CUENTA DE AVANCE",
+    "items": [
+     {
+      "t": "Cantidades medidas en sitio",
+      "s": "No lo que dice el reporte"
+     },
+     {
+      "t": "Retención aplicada",
+      "s": "Que sea la del contrato"
+     },
+     {
+      "t": "Partidas ya cobradas",
+      "s": "Que no se repitan"
+     }
+    ],
+    "fmt": "lista",
+    "t": {
+     "items": [
+      1.9,
+      3.5,
+      5.1
+     ],
+     "end": 6.5
+    }
+   },
+   "caption": "Antes de firmar una cuenta de avance.\n\n1. Cantidades medidas en sitio — No lo que dice el reporte\n2. Retención aplicada — Que sea la del contrato\n3. Partidas ya cobradas — Que no se repitan\n\nGuárdalo y mándaselo a tu residente.\n\n¿Cuál agregarías tú?\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 5,
+   "slot": "07:30",
+   "order": 13,
+   "dur": 9,
+   "t": {
+    "items": [
+     1.9,
+     3.5,
+     5.1
+    ],
+    "end": 6.5
+   }
+  },
+  {
+   "id": "h03",
+   "fmt": "chat",
+   "topic": "El inspector un viernes a las 4 pm",
+   "spec": {
+    "pov": "El inspector, *viernes 4 pm*",
+    "chat": [
+     {
+      "side": "l",
+      "who": "inspector",
+      "t": "Solo una observación rápida"
+     },
+     {
+      "side": "r",
+      "who": "residente",
+      "t": "¿Cuántas?"
+     },
+     {
+      "side": "l",
+      "who": "inspector",
+      "t": "34. Chiquitas."
+     }
+    ],
+    "punch": "RÁPIDA = 34 OBSERVACIONES",
+    "fmt": "chat",
+    "t": {
+     "bub": [
+      1.8,
+      3.3,
+      4.8
+     ],
+     "punch": 6.0,
+     "end": 6.8
+    }
+   },
+   "caption": "El inspector un viernes a las 4 pm. Situación genérica de obra, para reír y compartir.\n\nEtiqueta al colega que vivió esto 👇\n\n#vidadeingeniero #obraenclaro #residentedeobra #ingenieriacivil #construccion",
+   "day": 5,
+   "slot": "12:30",
+   "order": 14,
+   "dur": 9,
+   "t": {
+    "bub": [
+     1.8,
+     3.3,
+     4.8
+    ],
+    "punch": 6.0,
+    "end": 6.8
+   }
+  },
+  {
+   "id": "e03",
+   "fmt": "error",
+   "topic": "Dependencia rota en un cronograma",
+   "spec": {
+    "title": "CRONOGRAMA",
+    "lines": [
+     "Excavación: días 1 al 5",
+     "Cimientos: días 6 al 12",
+     "Columnas: días 10 al 19",
+     "Losa: días 20 al 27"
+    ],
+    "answer": 2,
+    "expl": "Columnas desde el día 10; cimientos hasta el *día 12*. Lógica rota.",
+    "fmt": "error",
+    "t": {
+     "doc": [
+      0.5,
+      0.8,
+      1.1,
+      1.4
+     ],
+     "cd": 2.2,
+     "reveal": 5.0,
+     "end": 6.9
+    }
+   },
+   "caption": "¿Dónde está el error? Documento de ejemplo: Cronograma.\n\nComenta la letra (A, B, C o D) antes de que termine el reel 👇\n\nLa respuesta está al final del video.\n\nDocumento de ejemplo.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 5,
+   "slot": "19:00",
+   "order": 15,
+   "dur": 9,
+   "t": {
+    "doc": [
+     0.5,
+     0.8,
+     1.1,
+     1.4
+    ],
+    "cd": 2.2,
+    "reveal": 5.0,
+    "end": 6.9
+   }
+  },
+  {
+   "id": "c04",
+   "fmt": "costo",
+   "topic": "Cuadrilla parada por falta de material",
+   "spec": {
+    "hook": "LA CUADRILLA ESPERANDO MATERIAL",
+    "sub": "Cuadrilla de ejemplo: 6 personas, 8 h.",
+    "rows": [
+     {
+      "l": "6 × 8 h × US$ 4.50",
+      "v": "US$ 216 / día"
+     },
+     {
+      "l": "El material no llegó",
+      "v": "5 días",
+      "bad": true
+     },
+     {
+      "l": "216 × 5 días",
+      "v": "= US$ 1,080"
+     }
+    ],
+    "total": 1080,
+    "unit": "US$",
+    "dec": 0,
+    "tag": "PEDIR A TIEMPO TAMBIÉN ES COSTO.",
+    "clabel": "MANO DE OBRA PARADA",
+    "fmt": "costo",
+    "t": {
+     "rows": [
+      1.7,
+      2.5,
+      3.3
+     ],
+     "cnt0": 4.0,
+     "cnt1": 5.9,
+     "tag": 6.2
+    }
+   },
+   "caption": "La cuadrilla esperando material. Cuenta de ejemplo: US$ 1,080.\n\n¿Qué material te ha frenado más veces la obra?\n\nCifras y precios de ejemplo; usa los de tu contrato.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #presupuestos",
+   "day": 6,
+   "slot": "07:30",
+   "order": 16,
+   "dur": 9,
+   "t": {
+    "rows": [
+     1.7,
+     2.5,
+     3.3
+    ],
+    "cnt0": 4.0,
+    "cnt1": 5.9,
+    "tag": 6.2
+   }
+  },
+  {
+   "id": "l04",
+   "fmt": "lista",
+   "topic": "Señales de un cronograma irreal",
+   "spec": {
+    "hook": "3 SEÑALES DE UN CRONOGRAMA IRREAL",
+    "items": [
+     {
+      "t": "Todo en cadena, sin holgura",
+      "s": "Un atraso mueve todo"
+     },
+     {
+      "t": "Sin permisos ni compras",
+      "s": "Solo actividades de obra"
+     },
+     {
+      "t": "Cuadrillas al 100% siempre",
+      "s": "Nadie se enferma ni llueve"
+     }
+    ],
+    "fmt": "lista",
+    "t": {
+     "items": [
+      1.9,
+      3.5,
+      5.1
+     ],
+     "end": 6.5
+    }
+   },
+   "caption": "3 señales de un cronograma irreal.\n\n1. Todo en cadena, sin holgura — Un atraso mueve todo\n2. Sin permisos ni compras — Solo actividades de obra\n3. Cuadrillas al 100% siempre — Nadie se enferma ni llueve\n\nGuárdalo y mándaselo a tu residente.\n\n¿Cuál agregarías tú?\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 6,
+   "slot": "12:30",
+   "order": 17,
+   "dur": 9,
+   "t": {
+    "items": [
+     1.9,
+     3.5,
+     5.1
+    ],
+    "end": 6.5
+   }
+  },
+  {
+   "id": "h04",
+   "fmt": "chat",
+   "topic": "La lluvia el día del vaciado",
+   "spec": {
+    "pov": "Día del vaciado. Pronóstico: *10% de lluvia*",
+    "chat": [
+     {
+      "side": "r",
+      "who": "residente",
+      "t": "Solo 10% de lluvia hoy"
+     },
+     {
+      "side": "l",
+      "who": "mixer",
+      "t": "Estoy llegando"
+     },
+     {
+      "side": "l",
+      "who": "cielo",
+      "t": "Yo también"
+     }
+    ],
+    "punch": "10% = TODO EL VACIADO",
+    "fmt": "chat",
+    "t": {
+     "bub": [
+      1.8,
+      3.3,
+      4.8
+     ],
+     "punch": 6.0,
+     "end": 6.8
+    }
+   },
+   "caption": "La lluvia el día del vaciado. Situación genérica de obra, para reír y compartir.\n\nEtiqueta al colega que vivió esto 👇\n\n#vidadeingeniero #obraenclaro #residentedeobra #ingenieriacivil #construccion",
+   "day": 6,
+   "slot": "19:00",
+   "order": 18,
+   "dur": 9,
+   "t": {
+    "bub": [
+     1.8,
+     3.3,
+     4.8
+    ],
+    "punch": 6.0,
+    "end": 6.8
+   }
+  },
+  {
+   "id": "e04",
+   "fmt": "error",
+   "topic": "A pagar sin descontar la retención",
+   "spec": {
+    "title": "CUENTA DE AVANCE",
+    "lines": [
+     "Contrato: US$ 120,000",
+     "Avance 25% = US$ 30,000",
+     "Retención 10% = US$ 3,000",
+     "A pagar = US$ 30,000"
+    ],
+    "answer": 3,
+    "expl": "30,000 − 3,000 = *US$ 27,000*. La retención no se la lleva el viento.",
+    "fmt": "error",
+    "t": {
+     "doc": [
+      0.5,
+      0.8,
+      1.1,
+      1.4
+     ],
+     "cd": 2.2,
+     "reveal": 5.0,
+     "end": 6.9
+    }
+   },
+   "caption": "¿Dónde está el error? Documento de ejemplo: Cuenta de avance.\n\nComenta la letra (A, B, C o D) antes de que termine el reel 👇\n\nLa respuesta está al final del video.\n\nDocumento de ejemplo.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 7,
+   "slot": "07:30",
+   "order": 19,
+   "dur": 9,
+   "t": {
+    "doc": [
+     0.5,
+     0.8,
+     1.1,
+     1.4
+    ],
+    "cd": 2.2,
+    "reveal": 5.0,
+    "end": 6.9
+   }
+  },
+  {
+   "id": "p04",
+   "fmt": "prompt",
+   "topic": "Notificación escrita de un evento",
+   "spec": {
+    "hook": "UNA NOTIFICACIÓN FORMAL EN 1 MINUTO",
+    "doctitle": "NOTAS DEL DÍA",
+    "doc": [
+     "Hoy 10:30: lluvia fuerte en sitio.",
+     "Se suspendió el vaciado de losa.",
+     "Cuadrilla de 8 personas en espera.",
+     "Camiones de concreto ya en ruta.",
+     "Sin acta firmada por inspección."
+    ],
+    "prompt": "Redacta una notificación formal breve: hecho, fecha, impacto en plazo y costo, y lo que solicito. Tono neutro y claro.",
+    "resp": [
+     "Asunto: suspensión por lluvia",
+     "Impacto: vaciado y 8 personas",
+     "*Solicito*: reconocer el tiempo perdido"
+    ],
+    "hl": 2,
+    "fmt": "prompt",
+    "t": {
+     "doc": 2.0,
+     "chat": 4.4,
+     "typeEnd": 7.2,
+     "resp": [
+      7.6,
+      8.2,
+      8.8
+     ],
+     "hl": 9.2,
+     "end": 9.7
+    }
+   },
+   "caption": "Una notificación formal en 1 minuto.\n\nPrompt para copiar:\nActúa como ingeniero residente. Con estas notas del día, redacta una notificación formal breve con:\n1) Hecho y fecha.\n2) Impacto en plazo y en costo.\n3) Lo que solicito.\nTono neutro, claro y sin culpar a nadie. No cites artículos de ley ni inventes cifras: usa solo lo que dicen las notas.\n\nLa IA ayuda a revisar; la decisión es tuya.\n\n¿Qué evento te gustaría notificar mejor?\n\nDocumento de ejemplo.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 7,
+   "slot": "12:30",
+   "order": 20,
+   "dur": 12,
+   "t": {
+    "doc": 2.0,
+    "chat": 4.4,
+    "typeEnd": 7.2,
+    "resp": [
+     7.6,
+     8.2,
+     8.8
+    ],
+    "hl": 9.2,
+    "end": 9.7
+   }
+  },
+  {
+   "id": "l05",
+   "fmt": "lista",
+   "topic": "Preguntas para cotizaciones",
+   "spec": {
+    "hook": "3 PREGUNTAS ANTES DE ACEPTAR UNA COTIZACIÓN",
+    "items": [
+     {
+      "t": "¿Incluye flete?",
+      "s": "El transporte cambia el total"
+     },
+     {
+      "t": "¿Hasta cuándo vale el precio?",
+      "s": "Pide la fecha por escrito"
+     },
+     {
+      "t": "¿Y si faltan unidades?",
+      "s": "Plazo y reposición"
+     }
+    ],
+    "fmt": "lista",
+    "t": {
+     "items": [
+      1.9,
+      3.5,
+      5.1
+     ],
+     "end": 6.5
+    }
+   },
+   "caption": "3 preguntas antes de aceptar una cotización.\n\n1. ¿Incluye flete? — El transporte cambia el total\n2. ¿Hasta cuándo vale el precio? — Pide la fecha por escrito\n3. ¿Y si faltan unidades? — Plazo y reposición\n\nGuárdalo y mándaselo a tu residente.\n\n¿Cuál agregarías tú?\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 7,
+   "slot": "19:00",
+   "order": 21,
+   "dur": 9,
+   "t": {
+    "items": [
+     1.9,
+     3.5,
+     5.1
+    ],
+    "end": 6.5
+   }
+  },
+  {
+   "id": "h05",
+   "fmt": "chat",
+   "topic": "El RFI que nadie responde",
+   "spec": {
+    "pov": "El RFI que nadie *responde*",
+    "chat": [
+     {
+      "side": "r",
+      "who": "residente",
+      "t": "Día 1: RFI enviado"
+     },
+     {
+      "side": "l",
+      "who": "oficina",
+      "t": "Día 22: «ver plano»"
+     },
+     {
+      "side": "r",
+      "who": "residente",
+      "t": "El plano que causó la duda"
+     }
+    ],
+    "punch": "RESPUESTA: «VER PLANO»",
+    "fmt": "chat",
+    "t": {
+     "bub": [
+      1.8,
+      3.3,
+      4.8
+     ],
+     "punch": 6.0,
+     "end": 6.8
+    }
+   },
+   "caption": "El RFI que nadie responde. Situación genérica de obra, para reír y compartir.\n\nEtiqueta al colega que vivió esto 👇\n\n#vidadeingeniero #obraenclaro #residentedeobra #ingenieriacivil #construccion",
+   "day": 8,
+   "slot": "07:30",
+   "order": 22,
+   "dur": 9,
+   "t": {
+    "bub": [
+     1.8,
+     3.3,
+     4.8
+    ],
+    "punch": 6.0,
+    "end": 6.8
+   }
+  },
+  {
+   "id": "e05",
+   "fmt": "error",
+   "topic": "Volumen de viga con un cero de más",
+   "spec": {
+    "title": "VIGA · CONCRETO",
+    "lines": [
+     "Viga 0.30 × 0.50 m",
+     "Largo 6.00 m",
+     "Vol = 0.30 × 0.50 × 6.00",
+     "Vol = 9.00 m³"
+    ],
+    "answer": 3,
+    "expl": "0.30 × 0.50 × 6.00 = *0.90 m³*. Un cero de más son 10 veces el concreto.",
+    "fmt": "error",
+    "t": {
+     "doc": [
+      0.5,
+      0.8,
+      1.1,
+      1.4
+     ],
+     "cd": 2.2,
+     "reveal": 5.0,
+     "end": 6.9
+    }
+   },
+   "caption": "¿Dónde está el error? Documento de ejemplo: Viga · concreto.\n\nComenta la letra (A, B, C o D) antes de que termine el reel 👇\n\nLa respuesta está al final del video.\n\nDocumento de ejemplo.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 8,
+   "slot": "12:30",
+   "order": 23,
+   "dur": 9,
+   "t": {
+    "doc": [
+     0.5,
+     0.8,
+     1.1,
+     1.4
+    ],
+    "cd": 2.2,
+    "reveal": 5.0,
+    "end": 6.9
+   }
+  },
+  {
+   "id": "p05",
+   "fmt": "prompt",
+   "topic": "Resumen de acta con responsables y fechas",
+   "spec": {
+    "hook": "DE UN ACTA CONFUSA A UNA TABLA CLARA",
+    "doctitle": "ACTA DE REUNIÓN",
+    "doc": [
+     "Se acordó revisar el drenaje.",
+     "Pedro enviará la cotización el viernes.",
+     "Falta definir quién aprueba el cambio.",
+     "Cliente confirma visita el martes.",
+     "Se pospone el vaciado hasta nuevo aviso."
+    ],
+    "prompt": "Resume esta acta en una tabla: decisión, responsable y fecha. Marca lo que quedó sin responsable.",
+    "resp": [
+     "Cotización: Pedro · viernes",
+     "Visita del cliente: martes",
+     "*Sin responsable*: aprobar el cambio"
+    ],
+    "hl": 2,
+    "fmt": "prompt",
+    "t": {
+     "doc": 2.0,
+     "chat": 4.4,
+     "typeEnd": 7.2,
+     "resp": [
+      7.6,
+      8.2,
+      8.8
+     ],
+     "hl": 9.2,
+     "end": 9.7
+    }
+   },
+   "caption": "De un acta confusa a una tabla clara.\n\nPrompt para copiar:\nActúa como secretario técnico de obra. Te paso el texto de un acta de reunión.\nArma una tabla con: decisión, responsable y fecha.\nAl final lista lo que quedó sin responsable o sin fecha, y propón una pregunta para cerrar cada pendiente.\nNo inventes responsables ni fechas.\n\nLa IA ayuda a revisar; la decisión es tuya.\n\n¿Qué acta quieres convertir en tabla?\n\nDocumento de ejemplo.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 8,
+   "slot": "19:00",
+   "order": 24,
+   "dur": 12,
+   "t": {
+    "doc": 2.0,
+    "chat": 4.4,
+    "typeEnd": 7.2,
+    "resp": [
+     7.6,
+     8.2,
+     8.8
+    ],
+    "hl": 9.2,
+    "end": 9.7
+   }
+  },
+  {
+   "id": "c05",
+   "fmt": "costo",
+   "topic": "Equipo alquilado parado por lluvia",
+   "spec": {
+    "hook": "LA MÁQUINA PARADA SIGUE COBRANDO",
+    "sub": "Retroexcavadora de ejemplo: US$ 65/h.",
+    "rows": [
+     {
+      "l": "US$ 65 × 8 h",
+      "v": "US$ 520 / día"
+     },
+     {
+      "l": "Días de lluvia",
+      "v": "4 días",
+      "bad": true
+     },
+     {
+      "l": "520 × 4 días",
+      "v": "= US$ 2,080"
+     }
+    ],
+    "total": 2080,
+    "unit": "US$",
+    "dec": 0,
+    "tag": "REVISA EL CONTRATO DE ALQUILER.",
+    "clabel": "ALQUILER SIN TRABAJAR",
+    "fmt": "costo",
+    "t": {
+     "rows": [
+      1.7,
+      2.5,
+      3.3
+     ],
+     "cnt0": 4.0,
+     "cnt1": 5.9,
+     "tag": 6.2
+    }
+   },
+   "caption": "La máquina parada sigue cobrando. Cuenta de ejemplo: US$ 2,080.\n\n¿Cómo manejas el alquiler de equipo en temporada de lluvia?\n\nCifras y precios de ejemplo; usa los de tu contrato.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #presupuestos",
+   "day": 9,
+   "slot": "07:30",
+   "order": 25,
+   "dur": 9,
+   "t": {
+    "rows": [
+     1.7,
+     2.5,
+     3.3
+    ],
+    "cnt0": 4.0,
+    "cnt1": 5.9,
+    "tag": 6.2
+   }
+  },
+  {
+   "id": "h06",
+   "fmt": "chat",
+   "topic": "El cronograma: reunión vs obra",
+   "spec": {
+    "pov": "El cronograma: *reunión vs obra*",
+    "chat": [
+     {
+      "side": "l",
+      "who": "reunión",
+      "t": "Todo en ruta, ing."
+     },
+     {
+      "side": "r",
+      "who": "obra",
+      "t": "Falta el permiso y el acero"
+     },
+     {
+      "side": "l",
+      "who": "reunión",
+      "t": "Eso es un detalle"
+     }
+    ],
+    "punch": "REUNIÓN: 100% · OBRA: 38%",
+    "fmt": "chat",
+    "t": {
+     "bub": [
+      1.8,
+      3.3,
+      4.8
+     ],
+     "punch": 6.0,
+     "end": 6.8
+    }
+   },
+   "caption": "El cronograma: reunión vs obra. Situación genérica de obra, para reír y compartir.\n\nEtiqueta al colega que vivió esto 👇\n\n#vidadeingeniero #obraenclaro #residentedeobra #ingenieriacivil #construccion",
+   "day": 9,
+   "slot": "12:30",
+   "order": 26,
+   "dur": 9,
+   "t": {
+    "bub": [
+     1.8,
+     3.3,
+     4.8
+    ],
+    "punch": 6.0,
+    "end": 6.8
+   }
+  },
+  {
+   "id": "e06",
+   "fmt": "error",
+   "topic": "Cota final de un desagüe que sube",
+   "spec": {
+    "title": "DESAGÜE",
+    "lines": [
+     "Longitud: 10.00 m",
+     "Pendiente: 2%",
+     "Desnivel = 10 × 0.02 = 0.20 m",
+     "Cota 2.50 inicial, 2.70 final"
+    ],
+    "answer": 3,
+    "expl": "El desagüe debe *bajar*: 2.50 − 0.20 = 2.30. Con 2.70 el agua sube.",
+    "fmt": "error",
+    "t": {
+     "doc": [
+      0.5,
+      0.8,
+      1.1,
+      1.4
+     ],
+     "cd": 2.2,
+     "reveal": 5.0,
+     "end": 6.9
+    }
+   },
+   "caption": "¿Dónde está el error? Documento de ejemplo: Desagüe.\n\nComenta la letra (A, B, C o D) antes de que termine el reel 👇\n\nLa respuesta está al final del video.\n\nDocumento de ejemplo.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 9,
+   "slot": "19:00",
+   "order": 27,
+   "dur": 9,
+   "t": {
+    "doc": [
+     0.5,
+     0.8,
+     1.1,
+     1.4
+    ],
+    "cd": 2.2,
+    "reveal": 5.0,
+    "end": 6.9
+   }
+  },
+  {
+   "id": "p06",
+   "fmt": "prompt",
+   "topic": "Comparar dos cotizaciones",
+   "spec": {
+    "hook": "COMPARA DOS COTIZACIONES SIN ERRORES",
+    "doctitle": "COTIZACIONES",
+    "doc": [
+     "A: US$ 4,850 · sin flete",
+     "B: US$ 5,100 · flete incluido",
+     "A: entrega en 15 días",
+     "B: entrega en 5 días",
+     "A: precio válido por 7 días"
+    ],
+    "prompt": "Compara estas dos cotizaciones en costo total, plazo y condiciones. Dime cuál conviene y qué falta preguntar.",
+    "resp": [
+     "*A no incluye flete*: falta su costo",
+     "B entrega 10 días antes",
+     "Pregunta: ¿hasta cuándo vale B?"
+    ],
+    "hl": 0,
+    "fmt": "prompt",
+    "t": {
+     "doc": 2.0,
+     "chat": 4.4,
+     "typeEnd": 7.2,
+     "resp": [
+      7.6,
+      8.2,
+      8.8
+     ],
+     "hl": 9.2,
+     "end": 9.7
+    }
+   },
+   "caption": "Compara dos cotizaciones sin errores.\n\nPrompt para copiar:\nActúa como comprador técnico de obra. Te paso dos cotizaciones del mismo material.\nCompáralas en: costo total (incluye flete, impuestos y condiciones), plazo de entrega, validez del precio y garantías.\nDime cuál conviene y qué datos faltan preguntar a cada proveedor. No supongas lo que no esté escrito.\n\nLa IA ayuda a revisar; la decisión es tuya.\n\n¿Qué cotización quieres comparar?\n\nDocumento de ejemplo.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 10,
+   "slot": "07:30",
+   "order": 28,
+   "dur": 12,
+   "t": {
+    "doc": 2.0,
+    "chat": 4.4,
+    "typeEnd": 7.2,
+    "resp": [
+     7.6,
+     8.2,
+     8.8
+    ],
+    "hl": 9.2,
+    "end": 9.7
+   }
+  },
+  {
+   "id": "c06",
+   "fmt": "costo",
+   "topic": "Retrabajo por repello mal escuadrado",
+   "spec": {
+    "hook": "REPELLO MAL ESCUADRADO",
+    "sub": "Costo de ejemplo: US$ 6.50 por m² rehecho.",
+    "rows": [
+     {
+      "l": "Área a rehacer",
+      "v": "120 m²",
+      "bad": true
+     },
+     {
+      "l": "Costo rehacer",
+      "v": "US$ 6.50 / m²"
+     },
+     {
+      "l": "120 × 6.50",
+      "v": "= US$ 780"
+     }
+    ],
+    "total": 780,
+    "unit": "US$",
+    "dec": 0,
+    "tag": "SE PAGA DOS VECES.",
+    "clabel": "RETRABAJO",
+    "fmt": "costo",
+    "t": {
+     "rows": [
+      1.7,
+      2.5,
+      3.3
+     ],
+     "cnt0": 4.0,
+     "cnt1": 5.9,
+     "tag": 6.2
+    }
+   },
+   "caption": "Repello mal escuadrado. Cuenta de ejemplo: US$ 780.\n\n¿Cuál es el retrabajo más común que ves en acabados?\n\nCifras y precios de ejemplo; usa los de tu contrato.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #presupuestos",
+   "day": 10,
+   "slot": "12:30",
+   "order": 29,
+   "dur": 9,
+   "t": {
+    "rows": [
+     1.7,
+     2.5,
+     3.3
+    ],
+    "cnt0": 4.0,
+    "cnt1": 5.9,
+    "tag": 6.2
+   }
+  },
+  {
+   "id": "l06",
+   "fmt": "lista",
+   "topic": "Fotos de respaldo en obra",
+   "spec": {
+    "hook": "3 FOTOS QUE SALVAN UNA OBRA",
+    "items": [
+     {
+      "t": "Lo que se va a tapar",
+      "s": "Antes del repello o la losa"
+     },
+     {
+      "t": "La misma toma cada semana",
+      "s": "Mismo ángulo, mismo lugar"
+     },
+     {
+      "t": "El incidente, con fecha",
+      "s": "Clima, daños, interrupciones"
+     }
+    ],
+    "fmt": "lista",
+    "t": {
+     "items": [
+      1.9,
+      3.5,
+      5.1
+     ],
+     "end": 6.5
+    }
+   },
+   "caption": "3 fotos que salvan una obra.\n\n1. Lo que se va a tapar — Antes del repello o la losa\n2. La misma toma cada semana — Mismo ángulo, mismo lugar\n3. El incidente, con fecha — Clima, daños, interrupciones\n\nGuárdalo y mándaselo a tu residente.\n\n¿Cuál agregarías tú?\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 10,
+   "slot": "19:00",
+   "order": 30,
+   "dur": 9,
+   "t": {
+    "items": [
+     1.9,
+     3.5,
+     5.1
+    ],
+    "end": 6.5
+   }
+  },
+  {
+   "id": "e07",
+   "fmt": "error",
+   "topic": "Suma de presupuesto con 100 de más",
+   "spec": {
+    "title": "PRESUPUESTO (US$)",
+    "lines": [
+     "Muro 50 m² × 20 = 1,000",
+     "Piso 30 m² × 15 = 450",
+     "Pintura 80 m² × 5 = 400",
+     "Subtotal = 1,950"
+    ],
+    "answer": 3,
+    "expl": "1,000 + 450 + 400 = *1,850*. Cien dólares que nadie pidió.",
+    "fmt": "error",
+    "t": {
+     "doc": [
+      0.5,
+      0.8,
+      1.1,
+      1.4
+     ],
+     "cd": 2.2,
+     "reveal": 5.0,
+     "end": 6.9
+    }
+   },
+   "caption": "¿Dónde está el error? Documento de ejemplo: Presupuesto (us$).\n\nComenta la letra (A, B, C o D) antes de que termine el reel 👇\n\nLa respuesta está al final del video.\n\nDocumento de ejemplo.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 11,
+   "slot": "07:30",
+   "order": 31,
+   "dur": 9,
+   "t": {
+    "doc": [
+     0.5,
+     0.8,
+     1.1,
+     1.4
+    ],
+    "cd": 2.2,
+    "reveal": 5.0,
+    "end": 6.9
+   }
+  },
+  {
+   "id": "p07",
+   "fmt": "prompt",
+   "topic": "Especificación técnica contra plano",
+   "spec": {
+    "hook": "LA IA CRUZA ESPECIFICACIÓN Y PLANO",
+    "doctitle": "ESPEC. VS PLANO",
+    "doc": [
+     "Espec.: concreto f'c = 280 kg/cm²",
+     "Plano: losa con f'c = 210 kg/cm²",
+     "Espec.: recubrimiento 4 cm",
+     "Plano: recubrimiento 2.5 cm",
+     "Espec.: acero grado 60"
+    ],
+    "prompt": "Compara la especificación con el plano y lista las contradicciones con su impacto. Una línea por contradicción.",
+    "resp": [
+     "Concreto: *280 vs 210* kg/cm²",
+     "Recubrimiento: 4 cm vs 2.5 cm",
+     "Acero: el plano no lo indica"
+    ],
+    "hl": 0,
+    "fmt": "prompt",
+    "t": {
+     "doc": 2.0,
+     "chat": 4.4,
+     "typeEnd": 7.2,
+     "resp": [
+      7.6,
+      8.2,
+      8.8
+     ],
+     "hl": 9.2,
+     "end": 9.7
+    }
+   },
+   "caption": "La ia cruza especificación y plano.\n\nPrompt para copiar:\nActúa como revisor de proyectos. Te paso un fragmento de la especificación técnica y el cuadro de datos del plano.\nCompáralos y lista las contradicciones: qué dice cada documento, cuál es el impacto y qué RFI sugieres enviar.\nUna línea por contradicción. No asumas cuál documento prevalece: indícalo como pregunta.\n\nLa IA ayuda a revisar; la decisión es tuya.\n\n¿Qué especificación quieres cruzar con su plano?\n\nDocumento de ejemplo.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 11,
+   "slot": "12:30",
+   "order": 32,
+   "dur": 12,
+   "t": {
+    "doc": 2.0,
+    "chat": 4.4,
+    "typeEnd": 7.2,
+    "resp": [
+     7.6,
+     8.2,
+     8.8
+    ],
+    "hl": 9.2,
+    "end": 9.7
+   }
+  },
+  {
+   "id": "c07",
+   "fmt": "costo",
+   "topic": "Cotización A (sin flete) vs B (todo incluido)",
+   "spec": {
+    "hook": "LA MÁS BARATA NO ERA LA MÁS BARATA",
+    "sub": "Dos cotizaciones de ejemplo.",
+    "rows": [
+     {
+      "l": "A: 4,850 + flete 420",
+      "v": "US$ 5,270",
+      "bad": true
+     },
+     {
+      "l": "B: todo incluido",
+      "v": "US$ 5,100"
+     },
+     {
+      "l": "5,270 − 5,100",
+      "v": "= US$ 170"
+     }
+    ],
+    "total": 170,
+    "unit": "US$",
+    "dec": 0,
+    "tag": "COMPARA EL TOTAL, NO EL PRECIO.",
+    "clabel": "AHORRO REAL",
+    "fmt": "costo",
+    "t": {
+     "rows": [
+      1.7,
+      2.5,
+      3.3
+     ],
+     "cnt0": 4.0,
+     "cnt1": 5.9,
+     "tag": 6.2
+    }
+   },
+   "caption": "La más barata no era la más barata. Cuenta de ejemplo: US$ 170.\n\n¿Qué es lo que más se olvida al comparar cotizaciones?\n\nCifras y precios de ejemplo; usa los de tu contrato.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #presupuestos",
+   "day": 11,
+   "slot": "19:00",
+   "order": 33,
+   "dur": 9,
+   "t": {
+    "rows": [
+     1.7,
+     2.5,
+     3.3
+    ],
+    "cnt0": 4.0,
+    "cnt1": 5.9,
+    "tag": 6.2
+   }
+  },
+  {
+   "id": "l07",
+   "fmt": "lista",
+   "topic": "Errores al leer un plano",
+   "spec": {
+    "hook": "3 ERRORES AL LEER UN PLANO",
+    "items": [
+     {
+      "t": "Medir con regla sobre el dibujo",
+      "s": "Usa las cotas, no el papel"
+     },
+     {
+      "t": "Olvidar la revisión",
+      "s": "¿Es la última versión?"
+     },
+     {
+      "t": "No cruzar con la especificación",
+      "s": "Plano y texto deben coincidir"
+     }
+    ],
+    "fmt": "lista",
+    "t": {
+     "items": [
+      1.9,
+      3.5,
+      5.1
+     ],
+     "end": 6.5
+    }
+   },
+   "caption": "3 errores al leer un plano.\n\n1. Medir con regla sobre el dibujo — Usa las cotas, no el papel\n2. Olvidar la revisión — ¿Es la última versión?\n3. No cruzar con la especificación — Plano y texto deben coincidir\n\nGuárdalo y mándaselo a tu residente.\n\n¿Cuál agregarías tú?\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 12,
+   "slot": "07:30",
+   "order": 34,
+   "dur": 9,
+   "t": {
+    "items": [
+     1.9,
+     3.5,
+     5.1
+    ],
+    "end": 6.5
+   }
+  },
+  {
+   "id": "h07",
+   "fmt": "chat",
+   "topic": "El plano dice una cosa, la obra otra",
+   "spec": {
+    "pov": "El plano dice una cosa. La obra, *otra*",
+    "chat": [
+     {
+      "side": "l",
+      "who": "arquitecto",
+      "t": "Eso está en el plano"
+     },
+     {
+      "side": "r",
+      "who": "residente",
+      "t": "¿Cuál versión?"
+     },
+     {
+      "side": "l",
+      "who": "arquitecto",
+      "t": "La última"
+     }
+    ],
+    "punch": "PLANO_FINAL_FINAL_3.PDF",
+    "fmt": "chat",
+    "t": {
+     "bub": [
+      1.8,
+      3.3,
+      4.8
+     ],
+     "punch": 6.0,
+     "end": 6.8
+    }
+   },
+   "caption": "El plano dice una cosa, la obra otra. Situación genérica de obra, para reír y compartir.\n\nEtiqueta al colega que vivió esto 👇\n\n#vidadeingeniero #obraenclaro #residentedeobra #ingenieriacivil #construccion",
+   "day": 12,
+   "slot": "12:30",
+   "order": 35,
+   "dur": 9,
+   "t": {
+    "bub": [
+     1.8,
+     3.3,
+     4.8
+    ],
+    "punch": 6.0,
+    "end": 6.8
+   }
+  },
+  {
+   "id": "p08",
+   "fmt": "prompt",
+   "topic": "Checklist de cierre de contrato",
+   "spec": {
+    "hook": "UN CHECKLIST DE CIERRE EN 20 SEGUNDOS",
+    "doctitle": "CIERRE DE OBRA",
+    "doc": [
+     "Obra terminada al 100%.",
+     "Pendientes (punch list): 14 ítems.",
+     "Manuales de equipos: sin entregar.",
+     "Planos as-built: en revisión.",
+     "Garantías: sin firmar."
+    ],
+    "prompt": "Arma un checklist de cierre de contrato con lo que falta, quién lo entrega y qué puede retrasar el pago final.",
+    "resp": [
+     "Falta: manuales y garantías",
+     "En revisión: planos as-built",
+     "*14 pendientes* por cerrar"
+    ],
+    "hl": 2,
+    "fmt": "prompt",
+    "t": {
+     "doc": 2.0,
+     "chat": 4.4,
+     "typeEnd": 7.2,
+     "resp": [
+      7.6,
+      8.2,
+      8.8
+     ],
+     "hl": 9.2,
+     "end": 9.7
+    }
+   },
+   "caption": "Un checklist de cierre en 20 segundos.\n\nPrompt para copiar:\nActúa como gerente de proyecto en el cierre de un contrato de obra. Con este estado de documentos, arma un checklist con: lo que falta, quién lo entrega, fecha límite sugerida y qué puede retrasar el pago final.\nUsa solo lo que dice el estado; si falta información, pregunta.\n\nLa IA ayuda a revisar; la decisión es tuya.\n\n¿Qué te falta para cerrar tu próximo contrato?\n\nDocumento de ejemplo.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 12,
+   "slot": "19:00",
+   "order": 36,
+   "dur": 12,
+   "t": {
+    "doc": 2.0,
+    "chat": 4.4,
+    "typeEnd": 7.2,
+    "resp": [
+     7.6,
+     8.2,
+     8.8
+    ],
+    "hl": 9.2,
+    "end": 9.7
+   }
+  },
+  {
+   "id": "c08",
+   "fmt": "costo",
+   "topic": "Avance declarado 40% vs medido 32%",
+   "spec": {
+    "hook": "8 PUNTOS DE AVANCE QUE NO EXISTEN",
+    "sub": "Contrato de ejemplo: US$ 250,000.",
+    "rows": [
+     {
+      "l": "Declarado: 40%",
+      "v": "US$ 100,000",
+      "bad": true
+     },
+     {
+      "l": "Medido en obra: 32%",
+      "v": "US$ 80,000"
+     },
+     {
+      "l": "Diferencia: 8 puntos",
+      "v": "= US$ 20,000"
+     }
+    ],
+    "total": 20000,
+    "unit": "US$",
+    "dec": 0,
+    "tag": "MIDE ANTES DE COBRAR.",
+    "clabel": "COBRO SIN RESPALDO",
+    "fmt": "costo",
+    "t": {
+     "rows": [
+      1.7,
+      2.5,
+      3.3
+     ],
+     "cnt0": 4.0,
+     "cnt1": 5.9,
+     "tag": 6.2
+    }
+   },
+   "caption": "8 puntos de avance que no existen. Cuenta de ejemplo: US$ 20,000.\n\n¿Cómo verificas el avance antes de firmar una cuenta?\n\nCifras y precios de ejemplo; usa los de tu contrato.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #presupuestos",
+   "day": 13,
+   "slot": "07:30",
+   "order": 37,
+   "dur": 9,
+   "t": {
+    "rows": [
+     1.7,
+     2.5,
+     3.3
+    ],
+    "cnt0": 4.0,
+    "cnt1": 5.9,
+    "tag": 6.2
+   }
+  },
+  {
+   "id": "l08",
+   "fmt": "lista",
+   "topic": "Respaldo de un reclamo",
+   "spec": {
+    "hook": "3 DOCUMENTOS QUE RESPALDAN UN RECLAMO",
+    "items": [
+     {
+      "t": "Notificación por escrito",
+      "s": "A tiempo y con fecha"
+     },
+     {
+      "t": "Registro fotográfico",
+      "s": "Antes, durante y después"
+     },
+     {
+      "t": "Bitácora del día",
+      "s": "Quién, qué y cuánto"
+     }
+    ],
+    "fmt": "lista",
+    "t": {
+     "items": [
+      1.9,
+      3.5,
+      5.1
+     ],
+     "end": 6.5
+    }
+   },
+   "caption": "3 documentos que respaldan un reclamo.\n\n1. Notificación por escrito — A tiempo y con fecha\n2. Registro fotográfico — Antes, durante y después\n3. Bitácora del día — Quién, qué y cuánto\n\nGuárdalo y mándaselo a tu residente.\n\n¿Cuál agregarías tú?\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 13,
+   "slot": "12:30",
+   "order": 38,
+   "dur": 9,
+   "t": {
+    "items": [
+     1.9,
+     3.5,
+     5.1
+    ],
+    "end": 6.5
+   }
+  },
+  {
+   "id": "h08",
+   "fmt": "chat",
+   "topic": "La cuenta de avance que nunca se paga",
+   "spec": {
+    "pov": "La cuenta de avance que *nunca se paga*",
+    "chat": [
+     {
+      "side": "r",
+      "who": "contratista",
+      "t": "Cuenta de avance enviada"
+     },
+     {
+      "side": "l",
+      "who": "cliente",
+      "t": "Recibida. En revisión."
+     },
+     {
+      "side": "l",
+      "who": "cliente",
+      "t": "(90 días después) En revisión."
+     }
+    ],
+    "punch": "EN REVISIÓN... DESDE ENERO",
+    "fmt": "chat",
+    "t": {
+     "bub": [
+      1.8,
+      3.3,
+      4.8
+     ],
+     "punch": 6.0,
+     "end": 6.8
+    }
+   },
+   "caption": "La cuenta de avance que nunca se paga. Situación genérica de obra, para reír y compartir.\n\nEtiqueta al colega que vivió esto 👇\n\n#vidadeingeniero #obraenclaro #residentedeobra #ingenieriacivil #construccion",
+   "day": 13,
+   "slot": "19:00",
+   "order": 39,
+   "dur": 9,
+   "t": {
+    "bub": [
+     1.8,
+     3.3,
+     4.8
+    ],
+    "punch": 6.0,
+    "end": 6.8
+   }
+  },
+  {
+   "id": "e08",
+   "fmt": "error",
+   "topic": "Corriente con el decimal movido",
+   "spec": {
+    "title": "CARGA ELÉCTRICA",
+    "lines": [
+     "10 luminarias de 18 W",
+     "Total = 10 × 18 = 180 W",
+     "Tensión: 120 V",
+     "Corriente = 180 ÷ 120 = 15 A"
+    ],
+    "answer": 3,
+    "expl": "180 ÷ 120 = *1.5 A*. Un decimal movido y el breaker sale 10 veces mayor.",
+    "fmt": "error",
+    "t": {
+     "doc": [
+      0.5,
+      0.8,
+      1.1,
+      1.4
+     ],
+     "cd": 2.2,
+     "reveal": 5.0,
+     "end": 6.9
+    }
+   },
+   "caption": "¿Dónde está el error? Documento de ejemplo: Carga eléctrica.\n\nComenta la letra (A, B, C o D) antes de que termine el reel 👇\n\nLa respuesta está al final del video.\n\nDocumento de ejemplo.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 14,
+   "slot": "07:30",
+   "order": 40,
+   "dur": 9,
+   "t": {
+    "doc": [
+     0.5,
+     0.8,
+     1.1,
+     1.4
+    ],
+    "cd": 2.2,
+    "reveal": 5.0,
+    "end": 6.9
+   }
+  },
+  {
+   "id": "c09",
+   "fmt": "costo",
+   "topic": "Trabajo adicional sin orden escrita",
+   "spec": {
+    "hook": "TRABAJO EXTRA SIN ORDEN ESCRITA",
+    "sub": "Adicional de ejemplo: 35 m² a US$ 48.",
+    "rows": [
+     {
+      "l": "Adicional ejecutado",
+      "v": "35 m²"
+     },
+     {
+      "l": "Precio de ejemplo",
+      "v": "US$ 48 / m²"
+     },
+     {
+      "l": "Orden escrita",
+      "v": "NO HAY",
+      "bad": true
+     }
+    ],
+    "total": 1680,
+    "unit": "US$",
+    "dec": 0,
+    "tag": "SIN PAPEL, NO HAY EXTRA.",
+    "clabel": "SE QUEDA SIN COBRAR",
+    "fmt": "costo",
+    "t": {
+     "rows": [
+      1.7,
+      2.5,
+      3.3
+     ],
+     "cnt0": 4.0,
+     "cnt1": 5.9,
+     "tag": 6.2
+    }
+   },
+   "caption": "Trabajo extra sin orden escrita. Cuenta de ejemplo: US$ 1,680.\n\n¿Alguna vez hiciste un extra «de palabra»?\n\nCifras y precios de ejemplo; usa los de tu contrato.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #presupuestos",
+   "day": 14,
+   "slot": "12:30",
+   "order": 41,
+   "dur": 9,
+   "t": {
+    "rows": [
+     1.7,
+     2.5,
+     3.3
+    ],
+    "cnt0": 4.0,
+    "cnt1": 5.9,
+    "tag": 6.2
+   }
+  },
+  {
+   "id": "l09",
+   "fmt": "lista",
+   "topic": "Prompts útiles para un residente",
+   "spec": {
+    "hook": "3 PROMPTS DE IA QUE UN RESIDENTE GUARDA",
+    "items": [
+     {
+      "t": "«Resume esta acta»",
+      "s": "Con responsable y fecha"
+     },
+     {
+      "t": "«Compara dos cotizaciones»",
+      "s": "Costo total, plazo, condiciones"
+     },
+     {
+      "t": "«Redacta esta notificación»",
+      "s": "Hecho, impacto y solicitud"
+     }
+    ],
+    "fmt": "lista",
+    "t": {
+     "items": [
+      1.9,
+      3.5,
+      5.1
+     ],
+     "end": 6.5
+    }
+   },
+   "caption": "3 prompts de ia que un residente guarda.\n\n1. «Resume esta acta» — Con responsable y fecha\n2. «Compara dos cotizaciones» — Costo total, plazo, condiciones\n3. «Redacta esta notificación» — Hecho, impacto y solicitud\n\nGuárdalo y mándaselo a tu residente.\n\n¿Cuál agregarías tú?\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 14,
+   "slot": "19:00",
+   "order": 42,
+   "dur": 9,
+   "t": {
+    "items": [
+     1.9,
+     3.5,
+     5.1
+    ],
+    "end": 6.5
+   }
+  },
+  {
+   "id": "h09",
+   "fmt": "chat",
+   "topic": "El maestro de obra: «así se hace de toda la vida»",
+   "spec": {
+    "pov": "El maestro: *«así se hace de toda la vida»*",
+    "chat": [
+     {
+      "side": "r",
+      "who": "residente",
+      "t": "El detalle dice otra cosa"
+     },
+     {
+      "side": "l",
+      "who": "maestro",
+      "t": "Ing., así se hace de toda la vida"
+     },
+     {
+      "side": "r",
+      "who": "residente",
+      "t": "Y el inspector llega a las 3"
+     }
+    ],
+    "punch": "LA VIDA NO ES UNA ESPECIFICACIÓN",
+    "fmt": "chat",
+    "t": {
+     "bub": [
+      1.8,
+      3.3,
+      4.8
+     ],
+     "punch": 6.0,
+     "end": 6.8
+    }
+   },
+   "caption": "El maestro de obra: «así se hace de toda la vida». Situación genérica de obra, para reír y compartir.\n\nEtiqueta al colega que vivió esto 👇\n\n#vidadeingeniero #obraenclaro #residentedeobra #ingenieriacivil #construccion",
+   "day": 15,
+   "slot": "07:30",
+   "order": 43,
+   "dur": 9,
+   "t": {
+    "bub": [
+     1.8,
+     3.3,
+     4.8
+    ],
+    "punch": 6.0,
+    "end": 6.8
+   }
+  },
+  {
+   "id": "e09",
+   "fmt": "error",
+   "topic": "Conversión de escala mal hecha",
+   "spec": {
+    "title": "LECTURA DE PLANO",
+    "lines": [
+     "Escala del plano: 1:100",
+     "Medida en plano: 4.5 cm",
+     "Real = 4.5 × 100 = 450 cm",
+     "Real = 45 m"
+    ],
+    "answer": 3,
+    "expl": "450 cm = *4.5 m*, no 45 m. Dividir entre 100 se olvida.",
+    "fmt": "error",
+    "t": {
+     "doc": [
+      0.5,
+      0.8,
+      1.1,
+      1.4
+     ],
+     "cd": 2.2,
+     "reveal": 5.0,
+     "end": 6.9
+    }
+   },
+   "caption": "¿Dónde está el error? Documento de ejemplo: Lectura de plano.\n\nComenta la letra (A, B, C o D) antes de que termine el reel 👇\n\nLa respuesta está al final del video.\n\nDocumento de ejemplo.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 15,
+   "slot": "12:30",
+   "order": 44,
+   "dur": 9,
+   "t": {
+    "doc": [
+     0.5,
+     0.8,
+     1.1,
+     1.4
+    ],
+    "cd": 2.2,
+    "reveal": 5.0,
+    "end": 6.9
+   }
+  },
+  {
+   "id": "p09",
+   "fmt": "prompt",
+   "topic": "Bitácora a informe diario",
+   "spec": {
+    "hook": "DE NOTAS SUELTAS A INFORME DIARIO",
+    "doctitle": "NOTAS DE BITÁCORA",
+    "doc": [
+     "7:00 llegó la cuadrilla (8).",
+     "9:30 llegó concreto, 6 m³.",
+     "11:00 falla de bomba, 40 min.",
+     "14:00 llovizna, se cubrió.",
+     "16:30 vaciado terminado."
+    ],
+    "prompt": "Convierte estas notas en un informe diario: personal, actividades, incidentes y pendientes. Máximo 6 líneas.",
+    "resp": [
+     "Personal: 8 · Concreto: 6 m³",
+     "*Incidente*: falla de bomba 40 min",
+     "Cierre: vaciado terminado 16:30"
+    ],
+    "hl": 1,
+    "fmt": "prompt",
+    "t": {
+     "doc": 2.0,
+     "chat": 4.4,
+     "typeEnd": 7.2,
+     "resp": [
+      7.6,
+      8.2,
+      8.8
+     ],
+     "hl": 9.2,
+     "end": 9.7
+    }
+   },
+   "caption": "De notas sueltas a informe diario.\n\nPrompt para copiar:\nActúa como residente de obra. Convierte estas notas de bitácora en un informe diario con: personal, actividades ejecutadas, incidentes y pendientes.\nMáximo 6 líneas, en orden cronológico y con las horas tal como aparecen. No agregues datos que no estén en las notas.\n\nLa IA ayuda a revisar; la decisión es tuya.\n\n¿Quieres probarlo con tus notas del día?\n\nDocumento de ejemplo.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 15,
+   "slot": "19:00",
+   "order": 45,
+   "dur": 12,
+   "t": {
+    "doc": 2.0,
+    "chat": 4.4,
+    "typeEnd": 7.2,
+    "resp": [
+     7.6,
+     8.2,
+     8.8
+    ],
+    "hl": 9.2,
+    "end": 9.7
+   }
+  },
+  {
+   "id": "l10",
+   "fmt": "lista",
+   "topic": "Lo que no se delega a la IA",
+   "spec": {
+    "hook": "3 COSAS QUE NO DELEGAS A LA IA",
+    "items": [
+     {
+      "t": "La decisión final",
+      "s": "Tú firmas, tú respondes"
+     },
+     {
+      "t": "Las cifras sin verificar",
+      "s": "Contrástalas con plano y contrato"
+     },
+     {
+      "t": "El criterio de obra",
+      "s": "La IA no estuvo en el sitio"
+     }
+    ],
+    "fmt": "lista",
+    "t": {
+     "items": [
+      1.9,
+      3.5,
+      5.1
+     ],
+     "end": 6.5
+    }
+   },
+   "caption": "3 cosas que no delegas a la ia.\n\n1. La decisión final — Tú firmas, tú respondes\n2. Las cifras sin verificar — Contrástalas con plano y contrato\n3. El criterio de obra — La IA no estuvo en el sitio\n\nGuárdalo y mándaselo a tu residente.\n\n¿Cuál agregarías tú?\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 16,
+   "slot": "07:30",
+   "order": 46,
+   "dur": 9,
+   "t": {
+    "items": [
+     1.9,
+     3.5,
+     5.1
+    ],
+    "end": 6.5
+   }
+  },
+  {
+   "id": "h10",
+   "fmt": "chat",
+   "topic": "La IA y el plano del arquitecto",
+   "spec": {
+    "pov": "Yo pidiéndole a la *IA* que entienda el plano",
+    "chat": [
+     {
+      "side": "r",
+      "who": "tú",
+      "t": "IA, ¿qué dice este plano?"
+     },
+     {
+      "side": "l",
+      "who": "IA",
+      "t": "Necesito más contexto"
+     },
+     {
+      "side": "r",
+      "who": "tú",
+      "t": "Yo también"
+     }
+    ],
+    "punch": "LA IA TAMBIÉN PIDIÓ UN RFI",
+    "fmt": "chat",
+    "t": {
+     "bub": [
+      1.8,
+      3.3,
+      4.8
+     ],
+     "punch": 6.0,
+     "end": 6.8
+    }
+   },
+   "caption": "La IA y el plano del arquitecto. Situación genérica de obra, para reír y compartir.\n\nEtiqueta al colega que vivió esto 👇\n\n#vidadeingeniero #obraenclaro #residentedeobra #ingenieriacivil #construccion",
+   "day": 16,
+   "slot": "12:30",
+   "order": 47,
+   "dur": 9,
+   "t": {
+    "bub": [
+     1.8,
+     3.3,
+     4.8
+    ],
+    "punch": 6.0,
+    "end": 6.8
+   }
+  },
+  {
+   "id": "e10",
+   "fmt": "error",
+   "topic": "Rendimiento de cuadrillas mal razonado",
+   "spec": {
+    "title": "RENDIMIENTO",
+    "lines": [
+     "Muro total: 40 m²",
+     "Una cuadrilla: 8 m² por día",
+     "Con 1 cuadrilla: 5 días",
+     "Con 2 cuadrillas: 10 días"
+    ],
+    "answer": 3,
+    "expl": "Con dos cuadrillas el tiempo baja a *2.5 días*; no se duplica.",
+    "fmt": "error",
+    "t": {
+     "doc": [
+      0.5,
+      0.8,
+      1.1,
+      1.4
+     ],
+     "cd": 2.2,
+     "reveal": 5.0,
+     "end": 6.9
+    }
+   },
+   "caption": "¿Dónde está el error? Documento de ejemplo: Rendimiento.\n\nComenta la letra (A, B, C o D) antes de que termine el reel 👇\n\nLa respuesta está al final del video.\n\nDocumento de ejemplo.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 16,
+   "slot": "19:00",
+   "order": 48,
+   "dur": 9,
+   "t": {
+    "doc": [
+     0.5,
+     0.8,
+     1.1,
+     1.4
+    ],
+    "cd": 2.2,
+    "reveal": 5.0,
+    "end": 6.9
+   }
+  },
+  {
+   "id": "p10",
+   "fmt": "prompt",
+   "topic": "Contradicciones entre adenda y pliego",
+   "spec": {
+    "hook": "LA ADENDA CONTRADICE AL PLIEGO",
+    "doctitle": "PLIEGO Y ADENDA",
+    "doc": [
+     "Pliego: entrega en 90 días.",
+     "Adenda 2: entrega en 75 días.",
+     "Pliego: garantía de 12 meses.",
+     "Adenda 2: no menciona garantía.",
+     "Anexo: visita técnica obligatoria."
+    ],
+    "prompt": "Compara el pliego y la adenda y lista lo que cambió o se contradice. Dime qué dice el documento sobre cuál prevalece.",
+    "resp": [
+     "Plazo: *90 vs 75 días*",
+     "Garantía: la adenda no la menciona",
+     "Pregunta: ¿cuál plazo manda?"
+    ],
+    "hl": 0,
+    "fmt": "prompt",
+    "t": {
+     "doc": 2.0,
+     "chat": 4.4,
+     "typeEnd": 7.2,
+     "resp": [
+      7.6,
+      8.2,
+      8.8
+     ],
+     "hl": 9.2,
+     "end": 9.7
+    }
+   },
+   "caption": "La adenda contradice al pliego.\n\nPrompt para copiar:\nActúa como revisor de pliegos. Te paso el texto del pliego y de una adenda.\nCompáralos y lista: 1) lo que cambió, 2) lo que se contradice, 3) lo que la adenda no menciona.\nSi el documento dice cuál prevalece, cítalo textual; si no lo dice, plantea la pregunta para enviar como consulta. No cites leyes ni inventes cláusulas.\n\nLa IA ayuda a revisar; la decisión es tuya.\n\n¿Qué adenda te dio más dolores de cabeza?\n\nDocumento de ejemplo.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #ingenieriacivil",
+   "day": 17,
+   "slot": "07:30",
+   "order": 49,
+   "dur": 12,
+   "t": {
+    "doc": 2.0,
+    "chat": 4.4,
+    "typeEnd": 7.2,
+    "resp": [
+     7.6,
+     8.2,
+     8.8
+    ],
+    "hl": 9.2,
+    "end": 9.7
+   }
+  },
+  {
+   "id": "c10",
+   "fmt": "costo",
+   "topic": "Camiones de concreto esperando al inicio del vaciado",
+   "spec": {
+    "hook": "EL VACIADO QUE ARRANCÓ TARDE",
+    "sub": "Camiones de ejemplo: US$ 40 por hora.",
+    "rows": [
+     {
+      "l": "4 camiones × 1.5 h",
+      "v": "6 h",
+      "bad": true
+     },
+     {
+      "l": "Tarifa de espera",
+      "v": "US$ 40 / h"
+     },
+     {
+      "l": "6 h × 40",
+      "v": "= US$ 240"
+     }
+    ],
+    "total": 240,
+    "unit": "US$",
+    "dec": 0,
+    "tag": "COORDINA ANTES DE VACIAR.",
+    "clabel": "COSTO DE ESPERAR",
+    "fmt": "costo",
+    "t": {
+     "rows": [
+      1.7,
+      2.5,
+      3.3
+     ],
+     "cnt0": 4.0,
+     "cnt1": 5.9,
+     "tag": 6.2
+    }
+   },
+   "caption": "El vaciado que arrancó tarde. Cuenta de ejemplo: US$ 240.\n\n¿Qué es lo que más retrasa tus vaciados?\n\nCifras y precios de ejemplo; usa los de tu contrato.\n\n#obraenclaro #IAparaingenieros #vidadeingeniero #construccion #presupuestos",
+   "day": 17,
+   "slot": "12:30",
+   "order": 50,
+   "dur": 9,
+   "t": {
+    "rows": [
+     1.7,
+     2.5,
+     3.3
+    ],
+    "cnt0": 4.0,
+    "cnt1": 5.9,
+    "tag": 6.2
+   }
+  }
+ ]
+}
