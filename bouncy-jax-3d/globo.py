@@ -2,7 +2,7 @@ import sys; ARGS=sys.argv[:]; exec(open("bj.py").read())
 import os
 from mathutils import Matrix,Euler
 FR=24; DUR=19.5; HERE=os.path.abspath(".")
-exec(open("tiempos.py").read())   # VOZ=[(t,archivo,texto)], env(t)
+exec(open("tiempos2.py").read())   # VOZ=[(t,archivo,texto)], env(t)
 ss=lambda x:(lambda x:x*x*(3-2*x))(min(1,max(0,x)))
 w=lambda t,a,b,f=.2:ss((t-a)/f)*(1-ss((t-b)/f))
 mix=lambda a,b,k:a+(b-a)*k

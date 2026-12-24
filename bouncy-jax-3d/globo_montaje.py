@@ -1,7 +1,7 @@
 import numpy as np,wave,subprocess,sys,os
 from PIL import Image,ImageDraw,ImageFont
 FR=24;DUR=19.5;N=int(DUR*FR);SR=44100
-exec(open('tiempos.py').read()); TV=[a for a,_ in VOZ]
+exec(open('tiempos2.py').read()); TV=[a for a,_ in VOZ]
 TX=[b for _,b in VOZ]
 import warnings; from scipy.signal import butter,sosfilt,resample_poly
 n=int(SR*DUR); voz=np.zeros(n); fx=np.zeros(n); D=[]; r=np.random.default_rng(2)
@@ -35,7 +35,7 @@ def cap(im,t):
         for j,w in enumerate(ws):
             a+=len(w)
             if u<a: act=j;break
-        z=1+.25*max(0,1-(t-t0+.05)/.15); sz=int((88 if len(ls)>1 else 118)*z); fo=F(sz); d=ImageDraw.Draw(im); y=1655; j=0
+        z=1+.25*max(0,1-(t-t0+.05)/.15); sz=int((88 if len(ls)>1 else 118 if len(TX[i])<12 else 96)*z); fo=F(sz); d=ImageDraw.Draw(im); y=1655; j=0
         for l in ls:
             sp=sz*.3; tw=sum(L.textlength(w,fo) for w in l)+sp*(len(l)-1); x=W/2-tw/2
             for w in l:

@@ -19,4 +19,4 @@ Se ejecuta desde esta carpeta. Las voces de `voz/` se generaron con Piper (es_MX
 
 ### Voz infantil, versión 2
 
-`voz_nino_v2.py` genera la voz con Qwen3-TTS VoiceDesign (1.7B) a partir de una descripción, en una sola toma, sin modificar el tono. El modelo va en `mod/`. `voz_cortar.py` separa las frases y `tiempos2.py` (variable `VOZ=B` o `VOZ=C`) las coloca. Sustituye a `voz_nino.py`, que sonaba robótica. Para usarla en `globo.py` y `globo_montaje.py`, cambiar `tiempos.py` por `tiempos2.py`.
+`voz_nino_v2.py` genera la voz con Qwen3-TTS VoiceDesign (1.7B) a partir de una descripción, en una sola toma, sin modificar el tono. El modelo va en `mod/`. `voz_cortar.py` separa las frases y `tiempos2.py` (variable `VOZ=B` o `VOZ=C`) las coloca. Sustituye a `voz_nino.py`, que sonaba robótica. El usuario eligió la voz B: `globo.py` y `globo_montaje.py` se ejecutan con `VOZ=B`.
