@@ -21,6 +21,6 @@ Se ejecuta desde esta carpeta. Las voces de `voz/` se generaron con Piper (es_MX
 
 `voz_nino_v2.py` genera la voz con Qwen3-TTS VoiceDesign (1.7B) a partir de una descripción, en una sola toma, sin modificar el tono. El modelo va en `mod/`. `voz_cortar.py` separa las frases y `tiempos2.py` (variable `VOZ=B` o `VOZ=C`) las coloca. Sustituye a `voz_nino.py`, que sonaba robótica. El usuario eligió la voz B: `globo.py` y `globo_montaje.py` se ejecutan con `VOZ=B`.
 
-## Bouncy v3 (en revisión)
+## Bouncy v3 y video largo "La estrellita perdida"
 
-Personaje rehecho para parecerse al original: `v3/base.py` (modelo), `v3/luz.py` (luz y pueblo), `v3/mira.py` (vistas f, p, l). Se ejecuta dentro de `v3/`. Falta la aprobación del usuario antes de animar.
+En `v3/`: `base.py` (Bouncy), `mundo.py` (Copito, estrellita, Luna, cohete, colina y espacio), `tiempos.py` (frases y escenas), `anim.py` (animación: `anim.py 0 2` y `anim.py 1 2` en paralelo, retoma los cuadros que falten), `musica.py`, `audio.py` (mezcla) y `monta.py` (subtítulos y video 1920x1080). Voces en `v3/voz/`, generadas con `gen5.py`/`gen6.py` y cortadas con `corta.py`. `luz.py` y `mira.py` son las vistas de prueba del personaje.

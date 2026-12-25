@@ -59,8 +59,8 @@ R=emp((0,0,0)); B=emp((0,0,.74),R)
 torso=melt([ell((0,-.01,.34),(.345,.335,.36),Y),ell((0,.01,.68),(.25,.23,.30),Y),cyl((0,.02,.75),(0,-.02,1.42),.19,Y,r2=.15)],PB,.03,14); torso.parent=B; pelo(torso,2600,.055)
 N=emp((0,-.02,1.17),B)
 cara=melt([ell((0,.06,.84),(.64,.60,.60),Y),ell((0,-.08,.50),(.52,.50,.34),Y),ell((.34,-.17,.42),(.31,.33,.27),Y),ell((-.34,-.17,.42),(.31,.33,.27),Y),ell((0,-.40,.36),(.38,.36,.29),Y),ell((0,-.62,.45),(.29,.27,.19),Y),ell((0,-.42,.22),(.27,.27,.17),Y),ell((.30,-.10,.60),(.32,.36,.30),Y),ell((-.30,-.10,.60),(.32,.36,.30),Y)],PC,.028,26)
-T=BVHTree.FromPolygons([v.co.copy() for v in cara.data.vertices],[tuple(p.vertices) for p in cara.data.polygons])
-def ray(o,d=(0,1,0)): l,n,_,_=T.ray_cast(Vector(o),Vector(d).normalized()); return l,n
+TBV=BVHTree.FromPolygons([v.co.copy() for v in cara.data.vertices],[tuple(p.vertices) for p in cara.data.polygons])
+def ray(o,d=(0,1,0)): l,n,_,_=TBV.ray_cast(Vector(o),Vector(d).normalized()); return l,n
 OX,OY,OZ,OR=.262,-.385,.835,.225
 g=cara.vertex_groups.new(name="d")
 for v in cara.data.vertices:
