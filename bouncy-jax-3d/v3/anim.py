@@ -151,7 +151,7 @@ def cuadro(t):
                 if vis<2.35: q.location=(cx+9-18*a+(i%3)*.6,(-2.6 if i%3==0 else 5+i),4.8-9.6*a+((i*2.3)%5)-2.5); q.scale=(1.0+.25*(i%2),)*3
         LOJ_=1-.98*max(0,1-abs(t-T["b12"]-d["b12"]-.55)/.28); hl=lo(1-abs(t-T["b12"]-d["b12"]-.7)/.8); LBO(.25+.4*hl); LE.location=(EX+9,16,4.2+.12*sin(t*1.2)); LE.rotation_euler=(0,.05*sin(t*1.5),-.28)
         for i,(_,a_,b_) in enumerate(LOJ): w_=LOJ_ if i==1 else 1; a_.rotation_euler=(-(.98*w_-.12),0,0); b_.rotation_euler=(1.15*w_-.35,0,0)
-        cama((cx+.9+2.0*m,-10.4-.8*m,1.5),(cx+.9+2.0*m,0,1.15+.5*m),40-3*m,.012*nb,t)
+        cama((cx+.9+2.0*m,-11.4-.2*m,1.7),(cx+.9+2.0*m,0,1.75-.05*m),40-3*m,.012*nb,t)
     elif t<E[9]:                                             # 8. la familia
         fondo(1); m=T["s2"]; ab=E["abr"]; ad=E["adi"]; u=t-m; vu=ss(t,m-.1,ab)
         cx=FX-6.6+.9*ss(t,E[8],E[8]+2)+(-7*ss(t,T["c2"]+.4,E[9]+1.5)); CO1.location=(cx,0,.2+.15*sin(t*1.9)); CO1.rotation_euler=(0,-.12+.05*sin(t*1.5),0)
@@ -166,8 +166,8 @@ def cuadro(t):
             al=ss(t,m-.3,m+.2); bai=.16*abs(sin(t*2*pi*.8+i*.9))*al; e.location=(l[0],l[1],l[2]+bai+.08*sin(t*1.7+i)); b_.rotation_euler=(0,.16*sin(t*2*pi*.8+i*1.3)*(.4+.6*al),(-.35 if t<m else -.12)*(1 if i else .6)); bf(.25+.4*al+.12*sin(t*6+i)*al); cierra(oj_,ojo(t,i*.43),.6*ss(t,ab,ab+.3)); h=.25*reb(t-ab,2.2) if i==0 else 0; b_.scale=(1+.2*h,1,1-.2*h)
         z1=ss(t,m-.2,ab); z2=ss(t,ad-.1,ad+.6); mx=FX-3.4+2.3*z1-2.5*z2; cama((mx,-12.0+1.2*z1-1.2*z2,1.5),(mx,2,1.5),40)
     else:                                                    # 9. buenas noches
-        fondo(0); u=t-E[9]; mi=ss(t,T["b15"]-.45,T["b15"]-.05); sa=ss(t,T["b15"]+.2,T["b15"]+.5); br,co=pose(t,[(E[9],REP),(T["b15"],REP)]); b1,c1=mano(t,f=1.6); br=(br[0],mezc((br[1],),(b1,),sa)[0]); co=(co[0],mezc((co[1],),(c1,),sa)[0]); du=ss(t,E["fin"]-.2,E["fin"]+.6)
-        bouncy(-.75,0,0,rz=.28*(1-mi)+.10*mi,boca=bc(.18),ojos=oj*(1-.55*du),cej=.5,ris=.5,br=br,co=co,mira=(.14*(1-mi),-.30*(1-mi)),cab=(-.36*(1-mi)+nod+.05*mi,.10*sin(t*1.1)*mi,.0),sq=resp*1.4); cola(t,.22,.5)
+        fondo(0); u=t-E[9]; mi=ss(t,T["b15"]-.45,T["b15"]-.05); sa=ss(t,T["b15"]+.2,T["b15"]+.5); br,co=pose(t,[(E[9],REP),(T["b15"],REP)]); b1,c1=mano(t,f=1.6); b1=(b1[0],-b1[1],0); c1=(c1[0],-c1[1],0); br=(mezc((br[0],),(b1,),sa)[0],br[1]); co=(mezc((co[0],),(c1,),sa)[0],co[1]); du=ss(t,E["fin"]-.2,E["fin"]+.6)
+        bouncy(-.75,0,0,rz=.28*(1-mi)+.10*mi,boca=bc(.18),ojos=oj*(1-du),cej=.5,ris=.5*(1-du),br=br,co=co,mira=(.14*(1-mi),-.30*(1-mi)),cab=(-.36*(1-mi)+nod+.05*mi,.10*sin(t*1.1)*mi,.0),sq=resp*1.4); cola(t,.22,.5)
         copito(.45,.05,0,rz=-.30,boca=.10,ojos=(oc if u<2 else 1-ss(u,2,3.2)),cab=(-.32*(1-ss(u,2,3.4))+.12*ss(u,2,3.4),-.30*ss(u,2,3.4),0),orej=(.25+.05*sin(t*2),.25+.05*sin(t*2)),sq=.03*sin(t*2*pi*.4),ry=-.10*ss(u,2,3.4),ris=.3)
         gu=1-.98*max(0,1-abs(u-1.9)/.3); L1.location=(-17,58,23); lucero(3.7,9,4.75+.10*sin(t*1.6),ry=.12*sin(t*1.4),rz=-.1,boca=.45,ojos=1,s=1.9+.12*reb(u-1.9),ris=.45,luz=60); a_,b_=SOJ[1][1],SOJ[1][2]; a_.rotation_euler=(-(.98*gu-.12),0,0)
         if u>1.6: chispas(t,E[9]+1.9,(3.7,8.6,4.75),18,2.4,.6,1.3)
@@ -183,5 +183,8 @@ if __name__=="__main__":
             m_.cycles.emission_sampling='NONE'
             if m_.use_nodes and "Principled BSDF" in m_.node_tree.nodes: m_.node_tree.nodes["Principled BSDF"].inputs["Subsurface Weight"].default_value=0
         for k in range(int(DUR*24)):
-            if (k//24)%m!=n or os.path.exists(f"g/{k:05d}.png"): continue
+            RG=os.environ.get("RANGOS")                      # RANGOS="a-b,c-d" rehace solo esos cuadros
+            if RG:
+                if k%m!=n or not any(int(q.split("-")[0])<=k<=int(q.split("-")[1]) for q in RG.split(",")): continue
+            elif (k//24)%m!=n or os.path.exists(f"g/{k:05d}.png"): continue
             t0=time.time(); cuadro(k/24); sc.render.filepath=f"{D_}/g/tmp{n}.png"; bpy.ops.render.render(write_still=True); os.replace(f"g/tmp{n}.png",f"g/{k:05d}.png"); print(k,round(time.time()-t0,1),flush=True)
