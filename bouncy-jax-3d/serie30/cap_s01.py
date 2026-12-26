@@ -3,7 +3,7 @@ for i,(x,y,c_) in enumerate(((-.75,-.55,"FF6FA8"),(-.35,-.95,"FFC93C"),(.05,-1.0
     e=pr(); TUL.append((e,x,y,i)); cyl((0,0,0),(0,0,.95),.035,mat("tallo","3FA04A",.7),e,seg=10); ell((.16,0,.35),(.17,.03,.07),mat("tallo","3FA04A",.7),e,(0,-.7,0),14); ell((-.14,0,.28),(.15,.03,.06),mat("tallo","3FA04A",.7),e,(0,.7,0),14)
     for k in range(5): a=k*2*pi/5; ell((.09*cos(a),.09*sin(a),1.07),(.085,.085,.16),mat("tul"+c_,c_,.5,em=.05),e,(.25*sin(a),-.25*cos(a),0),16)
 def flores(t,abre):                                            # abre: se apartan y dejan ver el huevo
-    for e,x,y,i in TUL: d_=1+1.25*abre; e.location=(XH+x*d_ if abre else XH+x,y if y<0 else y+.4*abre,0); e.rotation_euler=(.05*sin(t*1.6+i)-(.55*abre if y<0 else 0),.06*sin(t*1.9+i*2)+.35*abre*(1 if x>.2 else -1),0); e.scale=(1.0,1.0,1.0-.35*abre*(y<0))
+    for e,x,y,i in TUL: d_=1+1.25*abre; e.location=(XH+x*d_ if abre else XH+x,y if y<0 else y+.4*abre,0); e.rotation_euler=(.05*sin(t*1.6+i)-(.55*abre if y<0 else 0),.06*sin(t*1.9+i*2)+.35*abre*(1 if x>.2 else -1),0); e.scale=(1.25-.25*abre,1.25-.25*abre,1.38-.38*abre-.35*abre*(y<0))
 def cuadro(t):
     hb,hc,r_,oj,oc=todo(t); X=-1.35; e=E; ti=lambda a:.16*reb(t-a,3.2,2.4)
     if t<e[2]:                                               # huele las flores y tropieza

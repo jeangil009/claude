@@ -23,7 +23,7 @@ def cuadro(t):
         w=t-b-2.0; cop(t,xc,yc,0,rz=-.5 if u<=0 or u>=1 else -(gi)-pi/2*0+pi*0,anda=.8*an,sor=.6*en(t,b+2.0,T["c2"]+.3),ry=.10*sin((t-b)*7)*(w>0)*math.exp(-.6*max(0,w)),dcab=(0,.25*sin(t*5)*(w>0)*math.exp(-1.2*max(0,w)),0),br=((0,.1,0),(0,-.1,0)) if u>.6 else ((-1.1,-.1,0),(-1.1,.1,0))); bou(t,X-.35,rz=.42,p=pose(t,[(e[3],PEN),(b,FEL),(T["b5"],FEL),(T["b5"]+.2,APR)]),mira=(.16+.2*sin(gi)*an,.2),dcab=(0,.0,.35*sin(gi)*an)); cama((.25,-8.6,2.0),(.25,0,1.62),40)
     elif t<e[5]:                                             # el abrazo
         u=ss(t,ab,ab+.6); de=ss(t,e["ya"],e["ya"]+.5); k=u*(1-de); ca=ss(t,ab+.6,ab+1.8); huevo(XH,0,0,ry=te*(1-ca)+.05*sin(t*2.2)*ca,sq=.02*sin(t*3)*ca,brillo=.20*fr*(1-ca)+.45*ca,color="FFC27A" if t>ab+.8 else "9FD8FF")
-        bou(t,X+.62*k,-.15*k,rz=.42+.45*k,p=pose(t,[(e[4],PEN),(T["b6"],SEN),(T["b7"],APR),(ab,APR),(ab+.5,ABZ),(e["ya"],ABZ),(e["ya"]+.4,FEL)]),dcab=(.05,.22*k,0),ojos=.12 if k>.7 else oj,ris=.5*(k>.7)); cop(t,2.2-.95*k,-.2*k,rz=-.5-.5*k,ojos=.12 if k>.7 else oc,ris=.5*(k>.7),br=((-1.35*k-.3,.5-.2*k,0),(-1.35*k-.3,-.5+.2*k,0)),hop=.6*en(t,e["ya"]+.2,e[5]+1))
+        bou(t,X+.62*k,-.15*k,rz=.42+.12*k,p=pose(t,[(e[4],PEN),(T["b6"],SEN),(T["b7"],APR),(ab,APR),(ab+.5,ABZ),(e["ya"],ABZ),(e["ya"]+.4,FEL)]),dcab=(.10*k,.30*k,.12*k),ojos=.12 if k>.7 else oj,ris=.5*(k>.7)); cop(t,2.2-.95*k,-.2*k,rz=-.5-.5*k,ojos=.12 if k>.7 else oc,ris=.5*(k>.7),br=((-1.35*k-.3,.5-.2*k,0),(-1.35*k-.3,-.5+.2*k,0)),hop=.6*en(t,e["ya"]+.2,e[5]+1))
         if ca>.1:
             for i,q in enumerate(FIJ[:10]): v=(t*.5+i/10)%1; q.location=(XH+1.0*sin(i*2.4),-.95,.8+1.8*v); q.scale=(1.3*ca*(1-v)*v*4+.001,)*3
         cama((.3,-8.4+1.3*u*(1-de),1.9),(.3,0,1.62-.08*u),40)

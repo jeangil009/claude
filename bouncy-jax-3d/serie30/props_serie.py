@@ -32,7 +32,8 @@ for pts in(((.60,-1.45),(.64,-1.60),(.61,-1.72),(.67,-1.86),(.64,-1.98)),((.60,-
     GRI.append(S)
 HL_=bpy.data.lights.new("hl","POINT"); HL_.energy=0; HL_.shadow_soft_size=.5; q=bpy.data.objects.new("hl",HL_); sc.collection.objects.link(q); q.parent=HU; q.location=(0,-1.3,.9)
 HCN=HC.node_tree.nodes["Principled BSDF"]
-def huevo(x,y=0,z=0,rx=0,ry=0,rz=0,sq=0,s=1,brillo=0,color="FFE27A",grieta=0,abre=0,vuela=0):
+def huevo(x,y=0,z=0,rx=0,ry=0,rz=0,sq=0,s=1,brillo=0,color="FFE27A",grieta=0,abre=0,vuela=0,tin=0):
+    HCN.inputs["Base Color"].default_value=tuple(a+(b-a)*tin for a,b in zip(lin("FFF1D6"),lin(color)))
     HU.location=(x,y,z); HU.scale=(s,)*3; HUI.rotation_euler=(rx,ry,rz); HUI.scale=(1+sq*.5,1+sq*.5,1-sq); HL_.energy=90*brillo; HL_.color=lin(color)[:3]
     HCN.inputs["Emission Color"].default_value=lin(color); HCN.inputs["Emission Strength"].default_value=.03+.55*brillo
     HEN.hide_render=abre>.02
@@ -71,3 +72,18 @@ def chispa(x,y=0,z=0,rz=0,boca=.1,feliz=1,ojos=1,cab=(0,0,0),orej=(0,0),br=((0,.
 BUM=mat("burb","DFF6FF",.03,em=.05); BUM.node_tree.nodes["Principled BSDF"].inputs["Alpha"].default_value=.32
 BUR=[]
 for i in range(14): e=pr(); ell((0,0,0),(1,1,1),BUM,e,seg=32); ell((-.42,-.78,.46),(.15,.07,.19),HL,e,(-.4,0,-.4),14); BUR.append(e)
+
+def rueda(x,y=0,th=0,z=0,**k):                               # huevo rodando de punta a punta: x es su centro; devuelve la altura del centro
+    h=((.62*sin(th))**2+(.81*cos(th))**2)**.5; huevo(x-.80*sin(th),y,z+h-.80*cos(th),ry=th,**k); return z+h
+# tambor, notas y lago
+TAM=pr(); cyl((0,0,0),(0,0,.44),.40,mat("tamR","F2455C",.45),TAM); cyl((0,0,.43),(0,0,.50),.43,mat("tamB","FFF6E6",.6),TAM); cyl((0,0,0),(0,0,.06),.43,mat("tamA","FFC93C",.5),TAM)
+for i in range(10): a=i*pi/5; cyl((.41*cos(a),.41*sin(a),.06),(.41*cos(a+pi/10),.41*sin(a+pi/10),.43),.018,mat("tamA","FFC93C",.5),TAM,seg=8)
+NOTA=[]
+for i,c_ in enumerate(("FF6FA8","FFC93C","6C7BFF","3FCFA8","FF8A3D","B06CFF")):
+    e=pr(); NOTA.append(e); m_=mat("nota"+c_,c_,.4,em=.25); ell((0,0,0),(.15,.07,.11),m_,e,(0,-.4,0),20); cyl((.13,0,.03),(.13,0,.52),.028,m_,e); ell((.23,0,.44),(.13,.04,.05),m_,e,(0,.6,0),16)
+LAGO=pr(); ell((0,0,0),(3.6,1.55,.035),mat("agua1","3FB4F2",.08,em=.10),LAGO,seg=64); ell((0,0,-.004),(3.85,1.75,.030),mat("arena","F6DFA4",.9),LAGO,seg=64)
+OND=[]
+for i in range(3):
+    e=pr(); OND.append(e); bpy.ops.mesh.primitive_torus_add(location=(0,0,0),major_radius=1,minor_radius=.045,major_segments=48,minor_segments=8); o=fin(bpy.context.object,mat("onda","E9FAFF",.2,em=.3),None); o.parent=e; o.scale=(1,.45,.35)
+NEN=[]
+for x_,y_ in((-2.2,-.5),(1.9,.7),(2.5,-.4)): e=pr(); NEN.append((e,x_,y_)); ell((0,0,.03),(.34,.22,.02),mat("nenuf","4FBF5C",.6),e,seg=24); ell((.05,0,.10),(.10,.08,.08),mat("nenF","FF8FC0",.5),e,seg=16)
