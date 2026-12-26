@@ -1,6 +1,6 @@
 # motor comun de la semana:  python motor.py <capitulo> t 1.0,2.5   |   python motor.py <capitulo> <n> <m>
 import sys,time,os; A_=sys.argv[1:]; CAP=A_[0]
-exec(open("base.py").read()); exec(open("mundo_noche.py" if CAP in ("noche","s04") else "mundo.py").read()); exec(open("props.py").read()); exec(open("props_serie.py").read()); exec(open("tiempos.py").read()); D_=os.getcwd()
+exec(open("base.py").read()); exec(open("mundo_noche.py" if CAP in ("noche","s04","s08") else "mundo.py").read()); exec(open("props.py").read()); exec(open("props_serie.py").read()); exec(open("tiempos.py").read()); D_=os.getcwd()
 from mathutils import Matrix
 FIJ=[ell((0,0,-90),(.05,.05,.05),MES,None,seg=6) for _ in range(26)]
 lo=lambda x,a=0,b=1:max(a,min(b,x))
@@ -63,7 +63,7 @@ def mojado(t,x,y,z,n=6):                                     # gotas que caen de
     for i,g in enumerate(GOT[24:24+n]): u=(t*1.1+i/n)%1; g.location=(x+.42*sin(i*2.4),y-.35+.1*cos(i*3),z+1.25-1.1*u*u); g.scale=(.75*(1-.3*u),)*3
 
 def todo(t):                                                  # NOCHE: sin sol ni nubes blancas
-    if CAP in ('noche','s04'): limpia(); fondo(0); cola(t); SO.location=(0,0,-90); [setattr(q_,'location',(0,0,-90)) for q_ in NUB]; return hab('b',t),hab('c',t),.012*sin(t*2*pi*.55),ojo(t),ojo(t,1.3)
+    if CAP in ('noche','s04','s08'): limpia(); fondo(0); cola(t); SO.location=(0,0,-90); [setattr(q_,'location',(0,0,-90)) for q_ in NUB]; return hab('b',t),hab('c',t),.012*sin(t*2*pi*.55),ojo(t),ojo(t,1.3)
     return _todo(t)
 def _todo(t):                                                  # valores que usa cada cuadro
     limpia(); nubes(t); fondo(0); cola(t)
@@ -86,6 +86,9 @@ def cop(t,x=1.5,y=.1,z=0,rz=-.48,hop=0,rie=0,sor=0,tri=0,anda=0,**k):
     copito(x,y,z+(.32*hop+.22*anda)*j+.08*abs(o)*rie,rz=rz,**_u(d_,k))
 def pop(t,t0,l,v=2.4,dur=.9,s=1.0): chispas(t,t0,l,26,v,2.0,dur)
 en=lambda t,a,b,r=.2:ss(t,a,a+r)*(1-ss(t,b,b+r))              # vale 1 entre a y b
+def chis(t,x,y=0,z=0,rz=0,hop=0,rie=0,sor=0,**k):
+    h=hab("d",t); j=abs(sin(t*2*pi*1.9))*hop; o=sin(t*2*pi*3); d_=dict(boca=max(.14,.95*h,.65*rie*(.75+.25*o),.45*sor,.5*hop),ojos=.12 if rie>.4 else ojo(t,.6),ris=.6*rie,cab=(-.05+.05*h-.10*rie+.06*o*rie,.05*sin(t*1.8)+.08*o*rie,0),orej=(.18*sin(t*5)*(.3+hop),)*2,br=((-.35-.3*rie,.4+1.5*j,0),(-.35-.3*rie,-.4-1.5*j,0)),alas=.35+.12*sin(t*3)+.8*j,col=.35*sin(t*4),sq=.012*sin(t*3.4))
+    chispa(x,y,z+.28*j+.05*abs(o)*rie,rz=rz,**_u(d_,k))
 def pregunta(t,t0,x=-1.2,**k):                                 # cierre de cada capitulo: Bouncy mira a camara
     u=ss(t,t0,t0+.4); return dict(rz=k.pop("rz",.34)*(1-u)+.02*u,mira=(.10*(1-u),.12*(1-u)+.02),dcab=(0,.10*sin(t*2)*u,0),**k)
 exec(open(f"cap_{CAP}.py").read())

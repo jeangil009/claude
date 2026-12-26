@@ -87,3 +87,22 @@ for i in range(3):
     e=pr(); OND.append(e); bpy.ops.mesh.primitive_torus_add(location=(0,0,0),major_radius=1,minor_radius=.045,major_segments=48,minor_segments=8); o=fin(bpy.context.object,mat("onda","E9FAFF",.2,em=.3),None); o.parent=e; o.scale=(1,.45,.35)
 NEN=[]
 for x_,y_ in((-2.2,-.5),(1.9,.7),(2.5,-.4)): e=pr(); NEN.append((e,x_,y_)); ell((0,0,.03),(.34,.22,.02),mat("nenuf","4FBF5C",.6),e,seg=24); ell((.05,0,.10),(.10,.08,.08),mat("nenF","FF8FC0",.5),e,seg=16)
+# huella gigante, sombra que vuela y patita verde
+HUEL=[]; AR1=mat("arena2","F2D79B",.95); AR2=mat("arenaH","A9783F",.95)
+for k in range(4):
+    e=pr(); HUEL.append(e); ell((0,0,0),(2.05,1.55,.020),AR1,e,seg=48); ell((0,-.28,.012),(.82,.62,.022),AR2,e,seg=40)
+    for x_,y_,r_ in((-.80,.42,.55),(0,.68,0),(.80,.42,-.55)): ell((x_,y_,.012),(.27,.42,.022),AR2,e,(0,0,-r_ if False else r_),28); cyl((x_-.30*sin(r_)*1.3,y_+.42*cos(r_),.016),(x_-.62*sin(r_)*1.1,y_+.78*cos(r_),.016),.10,AR2,e,r2=.01,seg=10)
+SMB=bpy.data.materials.new("sombra"); SMB.use_nodes=True; q=SMB.node_tree.nodes["Principled BSDF"]; q.inputs["Base Color"].default_value=(.02,.05,.10,1); q.inputs["Roughness"].default_value=1; q.inputs["Alpha"].default_value=.55
+SOM=pr(); 
+def _pl(pts):
+    me=bpy.data.meshes.new("so"); me.from_pydata([(x,y,0) for x,y in pts],[],[tuple(range(len(pts)))]); me.materials.append(SMB); o=bpy.data.objects.new("so",me); sc.collection.objects.link(o); o.parent=SOM; o.visible_shadow=False; return o
+_pt=[(-3.1,.10),(-2.7,.34),(-2.2,.28),(-1.2,.42),(-.9,1.0),(-.5,2.6),(.2,1.9),(.75,2.3),(.9,1.4),(1.35,1.2),(1.0,.5),(2.2,.22),(3.3,.42),(3.0,0),(3.3,-.42),(2.2,-.22),(1.0,-.5),(1.35,-1.2),(.9,-1.4),(.75,-2.3),(.2,-1.9),(-.5,-2.6),(-.9,-1.0),(-1.2,-.42),(-2.2,-.28),(-2.7,-.34)]
+_pl(_pt)
+def sombra(x,y,s=1,al=1): SOM.location=(x,y,.045); SOM.scale=(s,s*(.75+.25*al),1)
+PATA=pr(); ell((0,.03,0),(.24,.06,.20),mat("hueco","2B1B3A",.9),PATA,seg=28); PATB=emp((0,-.02,-.02),PATA); o=melt([cyl((0,0,0),(0,-.26,.24),.10,VD),ell((0,-.30,.36),(.165,.11,.15),VD)]+[ell((k*.12,-.31,.50-.03*abs(k)),(.062,.062,.085),VD) for k in(-1,0,1)],VD,.016,6); o.parent=PATB
+ell((0,-.40,.35),(.085,.03,.075),VP,PATB,seg=20)
+for k in(-1,0,1): ell((k*.12,-.365,.51-.03*abs(k)),(.034,.02,.042),VP,PATB,seg=12)
+def patita(t,x,y,z,k=1,sal=0): 
+    PATA.location=(x,y,z); PATA.scale=(1.15*k+.001,)*3; PATB.scale=(1,1,max(.02,k)); PATB.rotation_euler=(0,.42*sin(t*8)*sal,0)
+NIDO=pr()
+for i in range(22): a=i*2.4; rr=.62+.10*((i*7)%5)/5; cyl((rr*cos(a),rr*sin(a)*.9,.05+.05*(i%4)),(rr*cos(a+.9),rr*sin(a+.9)*.9,.09+.05*((i*3)%4)),.045,mat("paja"+str(i%2),("E3B65A","C9954A")[i%2],.9),NIDO,seg=6)

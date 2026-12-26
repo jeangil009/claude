@@ -54,7 +54,7 @@ bril(E["abz"]+.6)
 for k in np.arange(E["dor"]+.9,DUR-1.5,2.4): pon(k,rui(1.0,150,700,1.2,3)*(1+.6*np.sin(2*np.pi*24*np.arange(int(1.0*SR))/SR)),.16,-.2); pon(k+1.15,bar(620,480,.6),.018,-.2)
 pon(E["tapa"]+.1,rui(.5,500,2500,5,8),.22); pon(E["dor2"]+.5,bar(2400,1200,1.0),.03,.2)""")
 exec(open("audio_serie.py").read()); exec(FX[CAP])
-f=wave.open(f"m_{CAP}.wav"); z_=np.frombuffer(f.readframes(f.getnframes()),np.int16).reshape(-1,2)/32768; z_=np.pad(z_,((0,max(0,n-len(z_))),(0,0)))[:n]; hp=butter(2,45,"high",fs=SR,output="sos"); z_=sosfilt(hp,z_,axis=0); z_=z_/np.sqrt(np.mean(z_**2))*(.060 if CAP in ('noche','s04') else .080)
+f=wave.open(f"m_{CAP}.wav"); z_=np.frombuffer(f.readframes(f.getnframes()),np.int16).reshape(-1,2)/32768; z_=np.pad(z_,((0,max(0,n-len(z_))),(0,0)))[:n]; hp=butter(2,45,"high",fs=SR,output="sos"); z_=sosfilt(hp,z_,axis=0); z_=z_/np.sqrt(np.mean(z_**2))*(.060 if CAP in ('noche','s04','s08') else .080)
 e=np.convolve(abs(voz).mean(1),np.ones(9000)/9000,"same"); du=(1-.42*np.minimum(1,e*14))[:,None]; mix=voz+z_*du+fx*.62; g=int(.8*SR); mix[-g:]*=np.linspace(1,0,g)[:,None]; mix=np.tanh(mix*1.15)*.85
 f=wave.open(f"a_{CAP}.wav","w"); f.setnchannels(2);f.setsampwidth(2);f.setframerate(SR); f.writeframes((mix*32767).astype(np.int16).tobytes()); f.close()
 rm=lambda x:round(float(np.sqrt(np.mean(x**2))),3); print(CAP,"DUR",round(DUR,2),"voz",rm(voz[abs(voz[:,0])>.01]),"musica",rm(z_),"pico",round(float(abs(mix).max()),2))
