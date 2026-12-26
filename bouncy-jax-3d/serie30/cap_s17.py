@@ -17,7 +17,7 @@ def cuadro(t):
         elif t<b3: z=H0+brinco(t,b2,1.0,b3-b2); en_=1
         else: z=H0; en_=2
         imp=sum(.42*math.exp(-5*(t-q))*cos(14*(t-q))*(t>=q) for q in(b1,b2,b3)); pes=ss(t,b3,b3+.3)*.22; hund=.10+max(-.12,imp)+pes; en3=en_==2; zc=z-(hund-.10 if t>=b1 and (z-H0)<.02 else 0)
-        x0,x1=-1.22,1.95; manta(x0+ (1-g)*1.6,x1,-.62,.98,.98,hund+.35*(1-g),1.05,.03*sin(t*6)*(1-g)*0)
+        x0,x1=-1.22,1.95; manta(x0+ (1-g)*1.6,x1,-.62,.98+.22*g,.98,hund+.35*(1-g),1.05,.03*sin(t*6)*(1-g)*0)
         gi=2*pi*(ss(t,b1+.1,b2-.1)); mi=1-ss(t,T["d1"]-.2,T["d1"]); fel=t>b1; chis(t,.48,-.62,(zc-.14 if t>c_ else z),rz=-.05,ry=gi if b1<t<b2 else .06*sin(t*7)*(t<c_),alas=ale(t) if t<c_ else 1.0 if not en3 else .35,br=BA(1.3+.5*sin(t*13),-.3) if t<c_ else BA(2.3 if not en3 else .9+1.0*en(t,T["b11"],e[4]+1)),pi_=(.5*sin(t*9)*(not en3),-.5*sin(t*9)*(not en3)) if not en3 else (-1.2,-1.2),feliz=1-1.5*mi,rie=.7*(b1<t<T["c2"]+.5),dcab=(.28*(1-fel),0,0),s=.95,dsq=.12*max(0,imp))
         if b3-.1<t<b3+1: chispas(t,b3,(.48,-1.0,1.6),18,2.2,1.4,.9)
         lz=lo((z-1.2)/2,0,1); bou(t,X-.05,-.62,rz=.62+.35*(1-g)*0,p=pose(t,[(e[3],SEN),(T["b7"]-.35,SEN),(T["b7"],SUJ),(T["b11"]-.1,SUJ),(T["b11"]+.2,ARR if False else SUJ)]),mira=(.14,.10-.40*lz),dcab=(-.26*lz,.08,0),sor=.6*en(t,c_,b1+.3),rie=.6*en(t,b1+.4,b3+.3),dsq=.03*max(0,imp)); cop(t,2.62+(1-g)*0,-.70,rz=-.80,br=((-1.45,.15,0),(-1.45,-.15,0)),dcab=(-.30*lz-.05,0,0),hop=.5*en(t,T["c2"],T["c2"]+d["c2"]) ,rie=.6*en(t,b1+.4,b3+.2),sor=.5*en(t,c_,b1)); cama((.40,-10.3,2.75),(.40,0,2.12),40)

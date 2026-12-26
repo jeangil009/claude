@@ -64,4 +64,39 @@ def s19():
     misterio(0,E["sale"]-.1,.8); brillo(E["sale"]+.1); tema(E["sale"]+.3,E[2]-.1,["C","F"],A,K,10,80); tema(E[2],E["p1"]-.2,["F","G"],S_,H,4,78); tema(E["p1"]+.7,E["p2"]-.2,["C"],("arpa",),K,0,60,g=.6); tema(T["b6"],E["m1"]-.2,["F","G"],("arpa","cuer"),H,0,68,g=.7); baja(E["mal"]+.25,76,5); tema(T["b8"],E["m2"]-.2,["Dm","G"],("pizz",),K,5,66,g=.7); tema(T["d0"],E[4]-.1,["C","F"],A,K,10,82); misterio(E[4],E["preg"]-.1,.7); suspenso()
 def s20():
     tema(0,E["ca"]-.1,["F","G"],("arpa","cuer"),H,0,68,g=.7); tambor(E["nota"],80); brillo(E["nota"]+.1); tema(E["nota"]+.4,E[2]-.1,["C","F","G"],("tromp","cuer","ritmo"),H,7,84); misterio(E[2],T["b6"]-.1,.8); tema(T["b6"],E["ab"]-.1,["C","G","C","F"],("pizz","ritmo palmas"),K,10,84); sube(E["ab"],E["ab"]+.8,50); tema(E["ab"]+.9,T["b10"]-.1,["F","G"],A,K,10,82); tema(E[4],E["preg"]-.1,["Am","F","Dm","G"],("cuer","arpa"),[(76,2),(74,2),(72,2),(71,2),(69,4)],4,56,g=.6); suspenso()
-M.update({k:k+"()" for k in("s%02d"%i for i in range(1,21))})
+N9=[(72,1),(71,.5),(72,.5),(67,1.5),(69,.5),(67,2),(65,1),(64,.5),(65,.5),(62,3)]          # nana del oso
+def nana(a,b,g=.8): tema(a,b,["C","F","G","C"][:max(1,min(4,round((b-a)/2)))],("arpa","cuer"),N9,4,60,g=g)
+def tierno(a,b,L=("F","C","Dm","G"),v=70): tema(a,b,list(L)[:max(1,min(len(L),round((b-a)/1.8)))],("cuer","tromp","arpa"),H,4,v)
+def s21():
+    tema(0,E[2]-.1,["Am","F","Dm","G"],("cuer","arpa"),[(76,2),(74,2),(72,2),(71,2),(69,4)],4,58,g=.7); tema(E[2],E[3]-.1,["F","C","Dm","G"],("cuer","arpa"),H,4,64,g=.8); brillo(E["abr"]+.45); tierno(E["abr"]+.6,E["cos"]-.1,("F","C","G","C"),76); tema(E["cos"],E[4]-.1,["C","G"],("pizz","ritmo palmas"),K,10,84); sube(E["ab"],E["ab"]+.9,50); misterio(T["b10"],E["preg"]-.1,.8); suspenso()
+def s22():
+    tema(0,E[2]-.1,["C","Am","F"],A,Q,5,70,g=.8); misterio(E[2],E["toc"]-.1,.8); baja(E["toc"]+.1,84,5); tema(T["c1"],T["d0"]-.1,["Dm","G"],("pizz",),K,5,66,g=.7); brillo(E["b1"]+.4); tema(E["b1"]+.7,E[3]-.1,["F","G"],("arpa","cuer"),H,0,70,g=.8); sube(E["b2"]-.4,E["b2"]+.3,55,2); brillo(E["b2"]+.6); tierno(E["b2"]+1.0,E[4]-.1,("C","F","G","C"),80); misterio(E["ojo"],E["preg"]-.1,.9); suspenso()
+def s23():
+    misterio(0,E["luz"]-.1,.8); brillo(E["luz"]); tema(E["luz"]+.4,E["z1"]-.1,["C","F","G"],A,K,10,78); nana(E["z1"]+.2,E["w2"]-.1); tambor(E["w2"],70); tema(E["w2"]+.3,E["z2"]-.1,["F","G"],("pizz",),K,5,74); nana(E["z2"]+.2,E["cos"]-.1); tema(E["cos"],E[3]-.05,["C","G"],("pizz","ritmo"),K,10,82); nana(E[3],E["bum"]-.15,.6)
+    for a in GOLP: tambor(a,104)
+    brillo(E["w3"]+.2); tema(E["w3"]+.5,E[4]-.1,["C","F","G","C"],("cuer","tromp","arpa"),H,7,80); misterio(E[4],T["o5"]-.1,.8); sube(T["o5"],E["z3"],55); baja(E["z3"]+.1,84,8); suspenso()
+def s24():
+    tema(0,E["lle"]-.1,["C","Am"],("arpa","cuer"),Q,0,64,g=.7); brillo(E["lle"]+.2); brillo(E["lle"]+1.0); tierno(E["lle"]+1.1,E[2]-.1,("C","F","G"),78); [n(9,E["cam"]+.22*i,72+(0,4,7,12,16,19)[i],.3,88) for i in range(6)]; tierno(E["cam"]+1.5,E["s1"]-.3,("F","G"),74); [n(9,E[k],q,.4,100) for k,q in(("s1",72),("s2",76),("s3",79))]; tema(E["s1"]+.1,E["cas"]-.1,["C","F","G","C"],("arpa","pizz","ritmo"),K,10,78); sube(E["cas"]-.05,E["cas"]+.9,55); tema(T["b10"],E[4]-.1,["G"],("arpa","pizz"),K,10,76); triste(E[4]+.3); tema(E[4]+1.6,E["preg"]-.1,["Am","F"],("arpa","pizz"),Q,4,60,g=.7); baja(T["d3"]-.2,79,5); suspenso()
+def s25():
+    tema(0,T["b2"]-.1,["Am","F","G"],A,Q,5,68,g=.7); tema(T["b2"],E["pre"]-.05,["C","F"],("arpa","cuer"),[(76,1),(79,1),(84,1),(83,.5),(81,.5),(79,1)],4,84); sube(E["pre"]-.2,E["pre"]+.3,60,2); brillo(E["pre"]+.2); tierno(E["pre"]+.6,E[2]-.1,("C","G"),82); tierno(E[2],E["sub"]-.1,("F","C","G"),80); tema(E["sub"],E[3]-.1,["C","G"],("pizz","ritmo palmas"),K,10,84); tema(E[3],E["sop"]-.1,["F","C","G"],S_,H,4,74); carrera(E["sop"],E[4]-.1); tambor(E["tor"]+.1,100); sec(E["tor"],E["vue"]-.1,["Am","Dm","F"],("cuer","tromp"),1.0); mel(8,E["tor"],.35,[(33,2),(33,2),(38,2),(38,2),(41,2),(41,2)],96); [tambor(E["tor"]+1.4*i,88) for i in range(1,5)]; sube(E["vue"]-.2,E["vue"]+1.2,60); tema(E[5]+.3,T["c3"]-.1,["F","C"],("arpa","cuer"),H,0,64,g=.7); tambor(T["c3"]+d["c3"]+.1,70); suspenso()
+def s26():
+    tema(0,E[2]-.1,["Am","F","Dm","G"],("cuer","arpa"),Q,4,64,g=.8); misterio(E[2],E["ove"]-.1,.7); tambor(E["ove"],76); tema(E["ove"]+.3,T["b5"]-.1,["C","G"],("pizz","ritmo"),K,10,82); misterio(T["b5"],E["nad"]-.05,.7); baja(E["nad"],84,7); toc(E["k1"]+.1); toc(E["k2"]+.1,100); tema(E["k1"]+1.0,T["b8"]-.1,["F","G"],("arpa",),H,0,64,g=.6); brillo(E["k2"]+.7); tema(T["c2"],E[4]-.1,["C","G"],("pizz","ritmo"),K,10,82); brillo(E["pop"]+.1); tierno(E["pop"]+.4,E[5]-.1,("C","F","G","C","F","G"),84)
+    [tambor(E["k3"]+q,118) for q in(0,.65)]; misterio(E["k3"]+1.5,E["preg"]-.1,.9); suspenso()
+def s27():
+    misterio(0,T["b1"]-.1,.8); sube(T["b1"]-.3,T["b1"]+.2,60); tierno(T["b1"]+.2,E[2]-.1,("C","F","G","C"),86); tema(E[2],T["b5"]-.1,["F","C","G"],A,H,g=.9); misterio(T["b5"],T["b6"]-.1,.6); tema(T["b6"],E[3]-.1,["C","G"],("pizz","ritmo"),K,10,80); tema(E[3],E["sal"]-.1,["Am","F"],("arpa","cuer"),Q,0,66,g=.8); brillo(T["b8"]+.6); tierno(E["sal"]+.5,E[4]-.1,("F","C","Dm","G"),76); brillo(T["d0"]); sec(E["osc"],E["preg"]-.1,["Am","Dm","F"],("cuer","tromp"),1.0); mel(8,E["osc"],.4,[(33,2),(33,2),(38,2),(38,2),(41,2)],98); [tambor(E["ate"]+q,118) for q in(0,.5)]; suspenso()
+def s28():
+    misterio(0,E["cta"]-.1,.9); [tambor(E["cta"]+q,70+12*i) for i,q in enumerate((0,.5,1.0))]; sube(E["cta"],E["ver"],50); tambor(E["ver"],118); sec(E["ver"]+.2,T["c1"]-.1,["Am","F"],("cuer","tromp"),.9); tema(T["c1"],E[3]-.1,["Dm","G"],("pizz",),K,5,70,g=.7); tema(E[3],E[4]-.1,["Am","F","Dm","G"],("cuer","arpa"),[(76,2),(74,2),(72,2),(71,2),(69,4)],4,60,g=.8); toc2(E["m1"]); tema(T["b8"],E["k1"]-.1,["F","G"],("arpa","pizz"),H,0,70,g=.8); toc2(E["m2"]); brillo(E["m2"]+.7); tierno(T["d1"],E[5]-.1,("F","G"),78); tierno(E[5],E["preg"]-.1,("C","F"),80); suspenso()
+def toc2(t):
+    for q in(0,.38): tambor(t+q,112); n(3,t+q,36,.2,96)
+def s29():
+    tema(0,T["d0"]-.1,["Am","F"],("cuer","arpa"),Q,4,62,g=.8); sube(T["d0"],T["m0"],55); tierno(T["m0"],E[2]-.1,("F","G"),82); carrera(E["vue"]-.1,E["abr"]-.05); brillo(E["abr"]); tambor(E["abr"],90); tema(E["abr"]+.2,E[3]-.1,["C","G","Am","F","C","F","G"],("cuer","tromp","arpa"),H,4,92); tierno(E[3],E[4]-.1,("F","C","Dm","G","C","F"),74); tierno(E[4],T["b7"]-.3,("C","G"),80); tema(T["b7"]-.1,E["preg"]-.1,["Am","F","Dm","G"],("cuer","arpa"),[(76,2),(74,2),(72,2),(71,2),(69,4)],4,60,g=.7); suspenso()
+def s30():
+    tema(0,T["m0"]-.1,["Am","F","G"],("cuer","arpa"),Q,4,62,g=.8); brillo(T["m0"]); tierno(T["m0"]+.2,E[2]-.1,("C","F","G","C"),86); tema(E[2],E[3]-.1,["C","G","Am","F","C","G"],("cuer","tromp","arpa","ritmo"),H,4,96); tema(E[3],T["b7"]-.1,["C","F","G"],("tromp","cuer","ritmo"),H,7,88); sube(T["b7"],E["bai"],60)
+    b=1/2.1; i=0; w=E["bai"]; f=E[5]-.6                        # fiesta al compas del baile
+    while w+i*b<f:
+        t=w+i*b; a=AC[["C","F","G","C"][(i//4)%4]]; n(8,t,a[0]-(12 if a[0]>47 else 0),.3,96); n(9,t,36,.1,96); n(9,t+b/2,42,.05,70); n(9,t+b/2,82,.05,60)
+        if i%2: n(9,t,39,.1,88)
+        for k in a[1:]: n(3,t+b/2,k,.15,76)
+        i+=1
+    J=[(72,.5),(76,.5),(79,1),(77,.5),(81,.5),(84,1),(83,.5),(79,.5),(74,1),(76,.5),(74,.5),(72,1)]; mel(10,w,b,J*int((f-w)/(b*8)),96); mel(4,T["b9"],b,J,70); calla(f,E["mov"]); brillo(f+.02); misterio(E["mov"],E["hue"]-.1,.9); brillo(E["hue"]+.2); tierno(E["hue"]+.4,E["preg"]-.1,("F","G"),82); suspenso()
+M.update({k:k+"()" for k in("s%02d"%i for i in range(1,31))})

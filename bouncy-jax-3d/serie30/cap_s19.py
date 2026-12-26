@@ -28,4 +28,4 @@ def cuadro(t):
         else:
             q_=ss(t,P,P+.4); pg=pregunta(t,P,rz=.45); mi=pg.pop("mira"); bou(t,-2.65,Yp,ZP,mira=mi,p=pose(t,[(e[4],SEN),(P,SEN),(P+.4,PEN)]),**pg); cop(t,TX_(3),Yp-.1,ZP,rz=-.3+.2*q_); chis(t,TX_(5)+.1,-.2,ZP,rz=-.4+.3*q_,dcab=(0,.12*sin(t*2),0)); g=.5+.5*sin(t*5); TMT[6].node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value=.1+.8*g; L=[]
             for i,q in enumerate(FIJ[:6]): v=(t*.6+i/6)%1; q.location=(TX_(6)+.3*sin(i*2.4),-1.0,.6+1.3*v); q.scale=(1.4*(1-v)*v*4+.001,)*3
-        notas_(t,L); pajarito(t,3.2 if t>=e[2] else 0,-.92,1.45+.0,rz=-.35,boca=0,ale=0,s=.95,cab=.12*sin(t*3)); z=ss(t,P+.2,e["fin"]+2) if t>=e[4] else 0; ci=ss(t,e[4],e[4]+.1); cama((-.15,-10.7+(1.1+.5*z)*ci,2.25),(-.15,0,1.52+.20*ci),40)
+        notas_(t,L); pajarito(t,3.2 if t>=e[2] else 0,-.92,1.45+.0,rz=-.35,boca=0,ale=0,s=.95,cab=.12*sin(t*3)); z=ss(t,P+.2,e["fin"]+2) if t>=e[4] else 0; ci=ss(t,e[4],e[4]+.1); cama((-.15,-10.7+(1.1+.5*z)*ci,2.25),(-.15,0,1.52+.28*ci),40)
