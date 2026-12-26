@@ -14,7 +14,7 @@ def cap(im,t):
             if u<a: act=j; break
         sz=62*(1+.2*max(0,1-(t-t0+.04)/.14)); fo=F(sz); y=1010-(len(ls)-1)*sz*1.18; cx=W/2; ar=None
         if ar: y=80; cx=ar*W
-        j=0; hi={"b":"#FFD23F","n":"#9BDCFF","c":"#FFB3D1","d":"#8CF0BE"}[k[0]]
+        j=0; hi={"b":"#FFD23F","n":"#9BDCFF","c":"#FFB3D1","d":"#8CF0BE","o":"#E8B57A","m":"#8FD0FF"}[k[0]]
         for l in ls:
             tw=sum(L.textlength(w,fo) for w in l)+sz*.3*(len(l)-1); linea(d_,cx-tw/2,y,l,fo,sz,[hi if j+q==act else "white" for q in range(len(l))]); j+=len(l); y+=sz*1.18
     return im

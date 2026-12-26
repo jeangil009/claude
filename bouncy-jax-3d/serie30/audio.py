@@ -3,7 +3,7 @@ exec(open("tiempos.py").read()); SR=44100
 from scipy.signal import butter,sosfilt,resample_poly
 n=int(SR*DUR); voz=np.zeros((n,2)); fx=np.zeros((n,2)); r=np.random.default_rng(4)
 for k,t in T.items():
-    v,s=ON[k]; v=resample_poly(v,SR//300,s//300); v=v/np.sqrt(np.mean(v[abs(v)>.02]**2))*.17; i=int(t*SR); v=v[:n-i]; pa={"b":-.08,"n":.05,"c":.18,"d":.05}[k[0]]; voz[i:i+len(v)]+=np.outer(v,[1-pa,1+pa])*{"b":1,"n":.9,"c":.9,"d":.9}[k[0]]
+    v,s=ON[k]; v=resample_poly(v,SR//300,s//300); v=v/np.sqrt(np.mean(v[abs(v)>.02]**2))*.17; i=int(t*SR); v=v[:n-i]; pa={"b":-.08,"n":.05,"c":.18,"d":.05,"o":.15,"m":.15}[k[0]]; voz[i:i+len(v)]+=np.outer(v,[1-pa,1+pa])*{"b":1,"n":.9,"c":.9,"d":.9,"o":1,"m":1}[k[0]]
 def pon(t,x,a,pan=0): 
     i=int(t*SR); x=x[:n-i]; fx[i:i+len(x)]+=a*np.outer(x,[1-pan,1+pan])
 def bar(f0,f1,l,vib=0): x=np.arange(int(l*SR))/SR; f=f0*(f1/f0)**(x/l)*(1+vib*np.sin(2*np.pi*7*x)); return np.sin(2*np.pi*np.cumsum(f)/SR)*np.minimum(1,x*80)*np.minimum(1,(l-x)*20)

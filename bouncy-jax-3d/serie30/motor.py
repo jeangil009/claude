@@ -1,6 +1,6 @@
 # motor comun de la semana:  python motor.py <capitulo> t 1.0,2.5   |   python motor.py <capitulo> <n> <m>
 import sys,time,os; A_=sys.argv[1:]; CAP=A_[0]
-exec(open("base.py").read()); exec(open("mundo_noche.py" if CAP in ("noche","s04","s08") else "mundo.py").read()); exec(open("props.py").read()); exec(open("props_serie.py").read()); (exec(open("props_serie2.py").read()) if CAP[0]=="s" and CAP[1:].isdigit() and int(CAP[1:])>10 else None); exec(open("tiempos.py").read()); D_=os.getcwd()
+exec(open("base.py").read()); exec(open("mundo_noche.py" if CAP in ("noche","s04","s08") else "mundo.py").read()); exec(open("props.py").read()); exec(open("props_serie.py").read()); (exec(open("props_serie2.py").read()) if CAP[0]=="s" and CAP[1:].isdigit() and int(CAP[1:])>10 else None); (exec(open("props_serie3.py").read()) if CAP[0]=="s" and CAP[1:].isdigit() and int(CAP[1:])>15 else None); exec(open("tiempos.py").read()); D_=os.getcwd()
 from mathutils import Matrix
 FIJ=[ell((0,0,-90),(.05,.05,.05),MES,None,seg=6) for _ in range(26)]
 lo=lambda x,a=0,b=1:max(a,min(b,x))

@@ -7,5 +7,5 @@ for sd in map(int,sys.argv[1].split(",")):
         for p,tx in ps.items():
             f=f"../serie/voz/{cap}_{p}_{sd}.wav"
             if os.path.exists(f) or (len(sys.argv)>2 and f"{cap}_{p}" not in sys.argv[2].split(",")): continue
-            t=time.time(); torch.manual_seed(sd); w,sr=m.generate_voice_design(text=tx,language="Spanish",instruct={"B":IB,"C":IC,"D":ID}[p]); sf.write(f,w[0],sr); print(cap,p,sd,round(len(w[0])/sr,1),"s en",round(time.time()-t),flush=True)
+            t=time.time(); torch.manual_seed(sd); w,sr=m.generate_voice_design(text=tx,language="Spanish",instruct={"B":IB,"C":IC,"D":ID,"O":IO,"M":IM}[p]); sf.write(f,w[0],sr); print(cap,p,sd,round(len(w[0])/sr,1),"s en",round(time.time()-t),flush=True)
 # Copito: mas tomas, porque es el que menos se entiende
