@@ -45,3 +45,29 @@ for i in range(12): pon(E["bur"]+.15+i*.11,glu(500+90*((i*5)%7)),.16,(-1)**i*.4)
 for i in range(6): plop(E["bur"]+3.0+i*.12,.18)
 salto_(T["b8"]+.6,.1,.10); pasos(E["abz"],E["abz"]+.6,.14); bril(T["d3"]); pon(T["b9"]-.05,boing(.45,240),.2,-.2)""")
 def crac(t,g=1.0): pon(t,rui(.05,1200,8000,60),1.0*g); pon(t+.05,rui(.04,2000,9000,70),.7*g); pon(t+.12,rui(.07,1000,7000,45),.8*g)
+
+def panza(t,l=.9): x=np.arange(int(l*SR))/SR; f=85+38*np.sin(2*np.pi*3.1*x)+22*np.sin(2*np.pi*7.3*x); pon(t,np.sin(2*np.pi*np.cumsum(f)/SR)*(.6+.4*np.sin(2*np.pi*11*x))*np.minimum(1,x*15)*np.minimum(1,(l-x)*10),.42); [pon(t+i*.16,glu(190+40*(i%3)),.22) for i in range(int(l/.16))]
+def pio(t,n_=4): [pon(t+i*.17,bar(2600+300*(i%2),3700,.07)+bar(3500,2500,.07),.085,.35) for i in range(n_)]
+def mastica(t,l): [pon(k,rui(.07,700,4500,38),.50,.05) for k in np.arange(t,t+l,.17)]
+def rechina(t,l=1.0): x=np.arange(int(l*SR))/SR; f=330+160*x/l+30*np.sin(2*np.pi*9*x); pon(t,np.sign(np.sin(2*np.pi*np.cumsum(f)/SR))*(.5+.5*np.sin(2*np.pi*23*x))*np.minimum(1,x*20)*np.minimum(1,(l-x)*12),.035,.2); pon(t,rui(l,200,900,.5,10),.10,.2)
+def burbs(t,n_=12): pon(t,rui(.35,700,7000,9),.7); [pon(t+.15+i*.11,glu(500+90*((i*5)%7)),.16,(-1)**i*.4) for i in range(n_)]
+FX.update(
+s11="""patin(.3,1.6); pasos(.5,1.9,.2,.1); pon(T["d1"],bar(500,900,.2),.08,.05)
+for k in(0,.40): pon(E["vu"]+k,rui(.9,500,2600,.5,6),.22,-.2+.5*k)
+salto_(E["sa"],-.2); cae(E["sa"]+.55); salto_(E["sa"]+.4,.1,.15); cae(E["sa"]+1.05)
+for i in range(8): pon(E["or"]+i*.23,bar(400+150*(i%2),650+150*(i%2),.12),.08,.2)
+bril(T["b7"]+.3); panza(E["ru"]); panza(E["ru2"],.7)""",
+s12="""patin(.3,1.6); panza(T["b0"]+.8,.7); mastica(E["co1"]+.35,.5); pon(T["d0"]-.05,rui(.3,500,4000,8),.6); pasos(E["zz"],E["zz"]+.1); morder(E["co2"]+.3); mastica(E["co2"]+.4,.4); [morder(E["cc"]+k,.7,.35) for k in(0,.35,.7)]; mastica(E["cc"]+.1,1.1)
+for i in range(6): pon(E["ro"]+i*.12,rui(.07,200,1500,45),.35,.6-.1*i)
+mastica(E["co3"]+.35,.7); bril(E["am"]+.3); [plop(T["d3"]+.7+.32*i,.5) for i in range(3)]; mastica(T["d3"]+1.0,.8)
+for i,q in enumerate(("g1","g2","g3")): pon(E[q],bar(140+30*i,460+60*i,.32),.34); pon(E[q]+.25,rui(.35,50,500,10),.8)""",
+s13="""patin(.3,1.6); [cae(T["d0"]+k) for k in(.1,.55)]
+for k in(.05,.42,.78): q=E["em"]+d["b4"]*k; pon(q,rui(.25,60,600,12),1.0); rechina(q,.3)
+pon(T["c1"]-.4,boing(.5,120),.3)
+for i in range(9): pon(E["cos"]+i*.14,rui(.09,2500,8000,20),.16)
+pon(E["ach"]+.05,rui(max(.2,E["bur"]-E["ach"]-.1),900,4000,.0,2),.14); pon(E["bur"],rui(.6,60,900,6),1.0); burbs(E["bur"],14); pon(E["chi"],bar(900,260,.5),.22); plop(E["chi"]+.5,1.1); rechina(E["ab"],1.3); bril(E["ab"]+.5); salto_(T["d2"],.05)""",
+s14="""patin(.3,1.6); pasos(E["va"],E["va"]+1.1,.2); pon(E["va"],rui(.3,80,500,9),.5)
+burbs(E["bur"],14); bril(E["bur"]+.5); bril(E["bur"]+1.3); rechina(E["ab"]-.05,.6); pon(E["ab"]+.5,rui(.2,90,700,16),.8); bril(E["ab"]+.4); pon(E["ab"]+.5,rui(.5,2500,8000,5,20),.18); pon(E["no"],bar(500,240,.45),.10); pon(T["b12"]-.1,rui(.25,2500,9000,8,60),.18)""",
+s15="""patin(.3,1.6); pon(1.7,rui(.4,2500,8000,6,20),.18); pon(E["pi"],rui(.4,100,900,5,10),.6); pon(T["b3"]-.1,rui(.3,60,600,12),.9); pasos(T["c0"]+.4,T["b3"]+.4,.16,.2); salto_(E["ar"]+.2,.3); salto_(E["ar"]+.8,.3)
+pio(E["pio"],4); pio(T["b6"]-.15,2); pon(T["d0"]+.05,bar(900,1500,.15),.07); pon(T["c1"]+.3,rui(1.4,2500,9000,1.2,6),.24,.2); [pon(T["c2"]+i*.13,rui(.05,900,6000,60),.55,.2) for i in range(4)]
+pon(E["te"]-.4,rui(.45,900,6000,2,8),.35); plop(E["te"]+.35,.9); pon(E["te"]+.4,rui(.2,150,1200,16),.7); bril(E["te"]+.4); pio(E["pio2"],6); pon(E["un"]-.3,rui(.3,2500,8000,6,20),.2); plop(E["un"],1.0); bril(E["un"]+.1); bril(E["un"]+.6); salto_(T["d2"],.1)""")
