@@ -16,5 +16,5 @@ def cuadro(t):
         p=e["pat"]; w=t-p; k=ss(w,0,.35)*(1+.25*reb(w-.3,3,4)); te=en(t,e[4]+.1,p,.2); huevo(XH,0,.06,ry=.10*sin(t*40)*te+.02*sin(t*3),brillo=.2+.3*en(t,p-.3,p+1),tin=.1,grieta=.96); 
         if w>0: patita(t,XH-.02,-.585,1.05,k,en(t,p+.6,DUR+9)); 
         if w>0: chispas(t,p,(XH,-.95,1.05),16,1.8,1.8,.7)
-        s=en(t,p+.05,T["c4"]+d["c4"]); pg=pregunta(t,e["preg"],rz=.42); bou(t,X,sor=.9*s,p=pose(t,[(e[4],APR),(p,APR),(p+.2,ARR),(T["b9"]+.9,ARR),(T["b9"]+1.2,SEN),(T["b10"]-.1,SEN),(T["b10"]+.2,PEN),(e["preg"],PEN),(e["preg"]+.4,APR)]),**pg); cop(t,C3,rz=-.5+.35*ss(t,e["preg"],e["preg"]+.4),sor=.9*s,hop=.7*en(t,T["c4"],T["c4"]+d["c4"])); cl=en(t,e[4]+.1,T["b9"]+.1,.5); z=ss(t,e["preg"]+.2,e["fin"]+2); cama((.3,-8.0+2.3*cl+.8*z,1.88-.3*cl),(.3,0,1.62-.35*cl),40)
+        s=en(t,p+.05,T["c4"]+d["c4"]); pg=pregunta(t,e["preg"],rz=.42); bou(t,X,sor=.9*s,p=pose(t,[(e[4],APR),(p,APR),(p+.2,ARR),(T["b9"]+.9,ARR),(T["b9"]+1.2,SEN),(T["b10"]-.1,SEN),(T["b10"]+.2,PEN),(e["preg"],PEN),(e["preg"]+.4,APR)]),**pg); cop(t,C3,rz=-.5+.35*ss(t,e["preg"],e["preg"]+.4),sor=.9*s,hop=.7*en(t,T["c4"],T["c4"]+d["c4"])); cl=en(t,e[4]+.1,T["b9"]+.1,.5); z=ss(t,e["preg"]+.2,e["fin"]+2); cama((.3,-8.0+.7*cl+.8*z,1.88-.05*cl),(.3,0,1.62-.02*cl),40)
 CAC=(((-.2,2.3,0),(-.2,-2.3,0)),((0,.9,0),(0,-.9,0)))
