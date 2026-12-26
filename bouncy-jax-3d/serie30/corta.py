@@ -18,7 +18,9 @@ for p,tx in G[cap].items():
             a,b=max(c[-1]+int(.15*sr),int((t-.40)*sr)),int((t+.10)*sr); c.append(a+int(np.argmin(e[a:b])) if b>a else a)
         c.append(len(x)); out=[]; pt=[]
         for i,(q,a,b) in enumerate(zip(fr,c,c[1:])):
-            z=x[a:b]; on=np.where(e[a:b]>.012*e.max())[0]; z=z[max(0,on[0]-500):on[-1]+1400].copy(); n=240; z[:n]*=np.linspace(0,1,n); z[-n:]*=np.linspace(1,0,n); sf.write(f"voz/{cap}/_{p.lower()}{i}.wav",z/abs(z).max()*.9,sr,subtype="PCM_16")
+            z=x[a:b]; on=np.where(e[a:b]>.012*e.max())[0]; 
+            if len(on)<2400 or abs(z).max()==0: pt.append(0); out.append(f'VACIA {q}'); sf.write(f"voz/{cap}/_{p.lower()}{i}.wav",np.zeros(4800),sr); continue
+            z=z[max(0,on[0]-500):on[-1]+1400].copy(); n=240; z[:n]*=np.linspace(0,1,n); z[-n:]*=np.linspace(1,0,n); sf.write(f"voz/{cap}/_{p.lower()}{i}.wav",z/abs(z).max()*.9,sr,subtype="PCM_16")
             h="".join(s.text for s in W.transcribe(np.pad(resample_poly(z,160,sr//100),4000).astype(np.float32),language="es")[0]).strip(); no=difflib.SequenceMatcher(None,nz(q),nz(h)).ratio(); pt.append(no); out.append(f"{no:.2f} {p.lower()}{i} {len(z)/sr:.2f} «{q.strip()}» -> {h}")
         m_=sum(pt)/len(pt); print(f,round(m_,2),*out,sep="\n  ",flush=True)
         if m_>mejor:
