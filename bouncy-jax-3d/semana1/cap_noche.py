@@ -8,7 +8,7 @@ def cuadro(t):
         ab=ss(t,e["abre"],e["abre"]+.2); ce=en(t,T["b0"]+.7,e["abre"],.25); encama(t,rz=-.35,ojos=1-.95*ce if ce>.05 else oc,dcab=(0,.06*sin(t*1.6),.12*sin(t*2.2)*(t<T["b0"])),dorej=(-.25*reb(t-e["abre"],3,3),)*2,sor=.35*ab*(t<e["abre"]+.8))
         bou(t,X,0,Z,rz=.42,p=pose(t,[(T["b0"],REP),(T["b0"]+.4,PEN),(T["b1"],FEL),(T["b1"]+.5,SEN)]),mira=(.16,.16-.4*en(t,T["b1"]+.3,e[2]+1)),dcab=(-.12*en(t,T["b1"]+.3,e[2]+1),0,0),**S_); a=1-ss(t,.1,1.7); cama((.3,-8.0,1.75),(.3,0,1.35+2.4*a),40)
     elif t<e[3]:                                             # cuentan estrellas
-        ps=((-1.9,-1.0,4.15),(.45,-1.0,4.75),(2.6,-1.0,4.2)); bz=ss(t,e["bz"]-.1,e["bz"]+.3)
+        ps=((-1.9,-1.0,4.15),(.45,-1.0,4.45),(2.6,-1.0,4.2)); bz=ss(t,e["bz"]-.1,e["bz"]+.3)
         for i,k in enumerate(("b2","b3","b4")): w=t-T[k]-.15; s=ss(w,0,.25)*(1+.35*reb(w,2.6,3)); EST[i].location=(ps[i][0],ps[i][1],ps[i][2]+.06*sin(t*2+i)); EST[i].scale=(.40*s+.001,)*3; EST[i].rotation_euler=(0,.18*sin(t*1.6+i),.35*sin(t*1.1+i)); 
         for i,k in enumerate(("b2","b3","b4")):
             if 0<t-T[k]-.15<.8: chispas(t,T[k]+.15,ps[i],14,1.7,.5,.8)

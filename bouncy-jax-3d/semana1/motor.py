@@ -63,7 +63,7 @@ def mojado(t,x,y,z,n=6):                                     # gotas que caen de
     for i,g in enumerate(GOT[24:24+n]): u=(t*1.1+i/n)%1; g.location=(x+.42*sin(i*2.4),y-.35+.1*cos(i*3),z+1.25-1.1*u*u); g.scale=(.75*(1-.3*u),)*3
 
 def todo(t):                                                  # NOCHE: sin sol ni nubes blancas
-    if CAP=='noche': limpia(); fondo(0); cola(t); SO.location=(0,0,-90); return hab('b',t),hab('c',t),.012*sin(t*2*pi*.55),ojo(t),ojo(t,1.3)
+    if CAP=='noche': limpia(); fondo(0); cola(t); SO.location=(0,0,-90); [setattr(q_,'location',(0,0,-90)) for q_ in NUB]; return hab('b',t),hab('c',t),.012*sin(t*2*pi*.55),ojo(t),ojo(t,1.3)
     return _todo(t)
 def _todo(t):                                                  # valores que usa cada cuadro
     limpia(); nubes(t); fondo(0); cola(t)
