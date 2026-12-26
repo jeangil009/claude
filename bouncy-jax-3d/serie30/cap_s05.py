@@ -11,7 +11,6 @@ def cuadro(t):
     elif t<e[3]:                                             # Copito se sube y corre encima
         w=t-e["p2"]; m,c_=e["mon"],e["caec"]; ab=en(t,m+.2,c_,.2); xe=kf(t,[(e["p2"],6.5),(m,1.6),(m+.5,.9),(c_-.2,-.4),(e[3]+.2,-7.0)]); th=-(6.5-xe)*1.35-5*(t-m)*(t>m); th=th if t<c_ else -(6.5-xe)*1.35-5*(c_-m); h=rueda(xe,0,th,sq=0); polvo(t,xe+.6,0,8,-1); u=ss(t,m-.3,m+.2); f=ss(t,c_,c_+.45); lz=sin(t*9)*ab
         xc=(-3.2+ .0)*(1-u)+(xe)*u if t<c_ else .1+.8*f; zc=(1.1*sin(pi*u)+2*h*u) if t<c_ else 1.6*(1-f)*(1-f)+.7*sin(pi*f)*(1-f); cop(t,xc,-.05,zc,rz=(.7*(1-u)-.10),ry=.20*lz,anda=0,pi_=(.9*sin(t*22)*ab,-.9*sin(t*22)*ab),sor=.8*en(t,T["c3"]-.2,e[3]+1),br=((-.3,1.6+.6*lz,0),(-.3,-1.6+.6*lz,0)) if t>m-.2 else ((-1.1,.3,0),(-1.1,-.3,0)),dorej=(.3*lz,-.3*lz))
-        if t>c_+.4: chispas(t,c_+.42,(.9,-.6,.3),14,1.6,1.8,.7)
         xb=kf(t,[(e["p2"]+.3,7.6),(e["p2"]+1.9,2.9)]); an=1-ss(t,e["p2"]+1.5,e["p2"]+1.9); bou(t,xb,.3,rz=-.42-.5*an,anda=an,p=pose(t,[(m,FEL),(T["c3"],FEL),(T["c3"]+.2,ARR)]),sor=.7*en(t,T["c3"],e[3]+1),mira=(-.18,.12)); cama((.3,-8.9,2.05),(.3,0,1.70),40)
     elif t<e[4]:                                             # rebota en el arbol y pasa entre las piernas
         a,p=e["arb"],e["pie"]; ARL.location=(2.55,.35,0); w=t-a; ARL.rotation_euler=(0,.05*reb(w,3,2.5),0); X=-1.5; xe=-6.5+(8.15)*ss(t,e["p3"],a)**1.0 if t<a else kf(t,[(a,1.65),(p,-.35),(p+.45,-1.5),(p+1.0,-5.5)]); xe=xe if t<a else xe

@@ -14,7 +14,7 @@ def cuadro(t):
     elif t<e[4]:                                             # cosquillas... demasiadas
         c_,r1=e["cos"],e["rojo"]; on=en(t,c_,r1-.15); k=ss(t,r1,r1+.35); cal=ss(t,e["cal"],e["cal"]+.7); w=t-r1; ti=on*sin(t*26)*.05*(1+1.6*ss(t,c_+.6,r1)); huevo(XH,0,.05*on*abs(sin(t*13)),ry=ti+.04*sin(t*50)*k*(1-cal),sq=-.07*k*(1-cal)+.06*reb(w,4,4),s=1+.10*k*(1-cal),brillo=.75*pu,color="FFD22E" if k<.5 or cal>.5 else "FF4A3D",tin=.75*(abs(k-.5)*2)*(1 if cal==0 else abs(cal-.5)*2))
         if k>0 and cal<.9:
-            for i,q in enumerate(HUM[:8]): u=(w*1.1+i/8)%1; s_=-1 if i%2 else 1; q.location=(XH+s_*(.25+1.0*u),-.05,1.55+.7*u); q.scale=(.55*u*(1-u)*4*(1-cal)*k+.001,)*3
+            for i,q in enumerate(HUM[:8]): u=(w*1.1+i/8)%1; s_=-1 if i%2 else 1; q.location=(XH+s_*(.25+1.0*u),-.05,1.55+.7*u); q.scale=(.85*u*(1-u)*4*(1-cal)*k+.001,)*3
         re=ss(w,0,.35); cop(t,1.42+.25*sin(t*3)*0+.75*re,-.15,.55*sin(pi*lo(w/.4))*(w>0),rz=-.62,br=((-1.3+.35*sin(t*24),.15,0),(-1.3-.35*sin(t*24),-.15,0)) if on>.4 else ((-.5,.8,0),(-.5,-.8,0)),rie=.9*en(t,T["c2"]-.1,T["c2"]+d["c2"]),sor=.9*en(t,r1,T["b8"]),tri=.4*en(t,T["b8"],e["cal"]))
         bou(t,X-.12*re*(1-cal),rz=.42,p=pose(t,[(e[3],FEL),(T["c2"],CAR),(r1,CAR),(r1+.2,ARR),(T["b7"]+.7,ARR),(T["b8"]-.1,APR)]),rie=.7*en(t,T["c2"],r1-.1),sor=.9*en(t,r1,T["b7"]+.7),tri=.6*en(t,T["b8"],e["cal"]),mira=(.16,.16),dcab=(.16*en(t,T["b8"],e["cal"]+.3),0,0)); cama((.3,-7.8,1.85),(.3,0,1.62),40,.05*math.exp(-5*w) if w>0 else 0,t)
     else:                                                    # a dormir... y desaparece
