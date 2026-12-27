@@ -18,7 +18,7 @@ Reporte en español, sin marca. Severidad propuesta, no dictamen. Visor 3D, hidr
 5. Clase del CSV sin elementos en el modelo: "no evaluado", no "cumple".
 
 ## Tareas
-- [ ] 1. Colisiones. `colisiones(rutas: list[str], tolerancia: float = 0.01) -> tuple[list[dict], dict]`. Grupos: estructura (IfcBeam, IfcColumn, IfcSlab, IfcWall, IfcFooting) contra MEP (IfcDistributionElement). Severidad: Alta si cruza viga, columna o zapata; Media en otro caso. Pruebas: cruce detectado (distancia > 0), contacto ignorado, mm igual a m, grupo vacío reportado.
-- [ ] 2. Requisitos. `requisitos(rutas, csv_path) -> tuple[list[dict], list[str]]`. CSV `clase,propiedad` con `Name` o `Pset.Propiedad`. Pruebas: faltante listado, presente no listado, clase ausente como no evaluada.
-- [ ] 3. Excel y CLI. `python revisar.py MODELO... --requisitos R.csv --salida reporte.xlsx`; hojas Resumen, Colisiones, Datos faltantes. Pruebas: hojas y conteos, archivo inválido da salida 2.
-- [ ] 4. Corrida con un IFC público de muestra y el modelo sintético; README de uso; push.
+- [x] 1. Colisiones. `colisiones(rutas: list[str], tolerancia: float = 0.01) -> tuple[list[dict], dict]`. Grupos: estructura (IfcBeam, IfcColumn, IfcSlab, IfcWall, IfcFooting) contra MEP (IfcDistributionElement). Severidad: Alta si cruza viga, columna o zapata; Media en otro caso. Pruebas: cruce detectado (distancia > 0), contacto ignorado, mm igual a m, grupo vacío reportado.
+- [x] 2. Requisitos. `requisitos(rutas, csv_path) -> tuple[list[dict], list[str]]`. CSV `clase,propiedad` con `Name` o `Pset.Propiedad`. Pruebas: faltante listado, presente no listado, clase ausente como no evaluada.
+- [x] 3. Excel y CLI. `python revisar.py MODELO... --requisitos R.csv --salida reporte.xlsx`; hojas Resumen, Colisiones, Datos faltantes. Pruebas: hojas y conteos, archivo inválido da salida 2.
+- [x] 4. Corrida con un IFC público de muestra y el modelo sintético; README de uso; push.

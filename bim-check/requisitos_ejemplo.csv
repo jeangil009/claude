@@ -1,0 +1,5 @@
+clase,propiedad
+IfcBeam,Name
+IfcColumn,Name
+IfcWall,Pset_WallCommon.FireRating
+IfcDoor,Pset_DoorCommon.FireRating
