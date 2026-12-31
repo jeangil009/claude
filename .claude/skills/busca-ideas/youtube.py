@@ -3,6 +3,7 @@
 No envía ninguna clave: el proxy del entorno añade el encabezado X-goog-api-key.
 """
 import argparse
+import http.client
 import json
 import os
 import re
@@ -24,6 +25,10 @@ class QuotaError(Exception):
     pass
 
 
+class NotFoundError(RuntimeError):
+    pass
+
+
 def api_error(status: int, body: str) -> Exception:
     try:
         error = json.loads(body)["error"]
@@ -34,6 +39,8 @@ def api_error(status: int, body: str) -> Exception:
     text = f"YouTube respondió {status}: {message}"
     if status == 429 or (status == 403 and reasons & {"quotaExceeded", "rateLimitExceeded"}):
         return QuotaError(text)
+    if status == 404:
+        return NotFoundError(text)
     return RuntimeError(text)
 
 
@@ -46,6 +53,8 @@ def fetch(endpoint: str, params: dict) -> dict:
         raise api_error(error.code, error.read().decode("utf-8", "replace")) from None
     except urllib.error.URLError as error:
         raise RuntimeError(f"No se pudo llegar a YouTube: {error.reason}") from None
+    except (OSError, http.client.HTTPException, ValueError) as error:
+        raise RuntimeError(f"Se cortó la respuesta de YouTube: {error}") from None
 
 
 def parse_duration(iso: str) -> int:
@@ -90,8 +99,11 @@ class YouTube:
             ids = []
             if data.get("items"):
                 uploads = data["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
-                page = self.fetch("playlistItems", {"part": "contentDetails",
-                                                    "maxResults": 50, "playlistId": uploads})
+                try:
+                    page = self.fetch("playlistItems", {"part": "contentDetails",
+                                                        "maxResults": 50, "playlistId": uploads})
+                except NotFoundError:
+                    page = {}
                 ids = [i["contentDetails"]["videoId"] for i in page.get("items", [])]
             self._histories[channel_id] = self.videos(ids)
         return self._histories[channel_id]
@@ -115,6 +127,10 @@ def buscar(yt: YouTube, queries: list[str], corpus: list[dict],
                     histories[video.channel_id] = yt.history(video.channel_id)
     except QuotaError:
         aviso = AVISO_CUPO
+    except RuntimeError as error:
+        if not histories:  # nada medido: es un fallo, no «sin resultados»
+            raise
+        aviso = f"La búsqueda se interrumpió ({error}): se muestran los videos ya medidos."
     return select(candidates, histories, judged, now), aviso
 
 
@@ -153,6 +169,17 @@ def run(args, yt: YouTube, now: datetime):
         record = {**row, "decision": args.decision, "razon": args.razon, **decided}
         append_decision(corpus_path, record)
         return record
+    if args.orden == "fusionar":
+        if not os.path.exists(args.archivo):
+            raise ValueError(f"No existe el archivo {args.archivo}")
+        local = load_corpus(corpus_path)
+        merged = load_corpus(args.archivo)
+        merged += [e for e in local if e not in merged]
+        merged.sort(key=lambda e: e.get("fecha", ""))
+        with open(corpus_path + ".tmp", "w", encoding="utf-8") as f:
+            f.writelines(json.dumps(e, ensure_ascii=False) + "\n" for e in merged)
+        os.replace(corpus_path + ".tmp", corpus_path)
+        return {"respuestas": len(merged)}
     if args.orden == "guardar":
         found = yt.videos([video_id(args.url)])
         if not found:
@@ -180,6 +207,7 @@ def main(argv=None, yt: YouTube | None = None, now: datetime | None = None) -> i
     save.add_argument("--url", required=True)
     save.add_argument("--razon", required=True)
     orders.add_parser("mostrar-si", parents=[common])
+    orders.add_parser("fusionar", parents=[common]).add_argument("--archivo", required=True)
     args = parser.parse_args(argv)
     try:
         result = run(args, yt or YouTube(), now or datetime.now(timezone.utc))

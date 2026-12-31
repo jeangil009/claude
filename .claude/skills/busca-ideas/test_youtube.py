@@ -1,15 +1,19 @@
 import contextlib
+import http.client
 import io
 import json
 import os
 import tempfile
 import unittest
+from unittest import mock
 from datetime import datetime, timezone
 
 from outliers import load_corpus
-from youtube import QuotaError, YouTube, api_error, buscar, main, parse_duration
+from youtube import (NotFoundError, QuotaError, YouTube, api_error, buscar, fetch,
+                     main, parse_duration)
 
 NOW = datetime(2026, 12, 31, tzinfo=timezone.utc)
+SKILL = os.path.join(os.path.dirname(os.path.abspath(__file__)), "SKILL.md")
 
 
 def item(id, views, channel="c", duration="PT50S", published="2026-12-01T00:00:00Z"):
@@ -76,6 +80,40 @@ class Buscar(unittest.TestCase):
             buscar(YouTube(Fake({})), [str(i) for i in range(9)], [], NOW)
 
 
+class Fallos(unittest.TestCase):
+    def failing(self, endpoint_to_fail, error, searches, when=lambda params: True):
+        fake = Fake(searches)
+
+        def call(endpoint, params):
+            if endpoint == endpoint_to_fail and when(params):
+                raise error
+            return fake(endpoint, params)
+        return YouTube(call)
+
+    def test_network_errors_become_runtime_errors(self):
+        for error in (TimeoutError("lento"), http.client.RemoteDisconnected("cortó")):
+            with mock.patch("urllib.request.urlopen", side_effect=error):
+                with self.assertRaises(RuntimeError):
+                    fetch("videos", {})
+
+    def test_channel_without_uploads_list_is_skipped(self):
+        self.assertIsInstance(api_error(404, "{}"), NotFoundError)
+        yt = self.failing("playlistItems", NotFoundError("404"), {"a": ["x"]})
+        self.assertEqual(buscar(yt, ["a"], [], NOW), ([], None))
+
+    def test_failure_midway_keeps_measured_results(self):
+        yt = self.failing("search", RuntimeError("500"), {"a": ["x"]},
+                          when=lambda params: params["q"] == "b")
+        results, aviso = buscar(yt, ["a", "b"], [], NOW)
+        self.assertEqual([v.id for v, _ in results], ["x"])
+        self.assertIn("500", aviso)
+
+    def test_failure_before_measuring_is_an_error(self):
+        yt = self.failing("search", RuntimeError("clave"), {})
+        with self.assertRaises(RuntimeError):
+            buscar(yt, ["a"], [], NOW)
+
+
 class Cli(unittest.TestCase):
     def setUp(self):
         folder = tempfile.TemporaryDirectory()
@@ -101,6 +139,30 @@ class Cli(unittest.TestCase):
             "canal": "n c", "vistas": 40000, "multiplo": 4.0,
             "decision": "si", "razon": "buen gancho", "fecha": "2026-12-31"}])
         code, _ = self.run_cli("responder", "--id", "zz", "--decision", "no", "--razon", "r")
+        self.assertEqual(code, 1)
+
+    def test_id_starting_with_dash(self):
+        with open(os.path.join(self.dir, "ultimos.json"), "w") as f:
+            json.dump([{"id": "-ab", "titulo": "t"}], f)
+        code, _ = self.run_cli("responder", "--id=-ab", "--decision", "no", "--razon=-no")
+        self.assertEqual((code, load_corpus(self.corpus)[0]["id"]), (0, "-ab"))
+        with open(SKILL, encoding="utf-8") as f:
+            self.assertIn("responder --id=<id>", f.read())
+
+    def test_fusionar_keeps_answers_from_both_sides(self):
+        def write(path, *rows):
+            with open(path, "w", encoding="utf-8") as f:
+                f.writelines(json.dumps(r) + "\n" for r in rows)
+        a = {"id": "a", "decision": "si", "fecha": "2026-12-30"}
+        b = {"id": "b", "decision": "si", "fecha": "2026-12-31"}
+        c = {"id": "c", "decision": "no", "fecha": "2026-12-29"}
+        other = os.path.join(self.dir, "drive.jsonl")
+        write(self.corpus, a, b)
+        write(other, a, c)
+        code, _ = self.run_cli("fusionar", "--archivo", other)
+        self.assertEqual(code, 0)
+        self.assertEqual(load_corpus(self.corpus), [c, a, b])
+        code, _ = self.run_cli("fusionar", "--archivo", os.path.join(self.dir, "no-existe"))
         self.assertEqual(code, 1)
 
     def test_guardar_and_mostrar_si(self):
