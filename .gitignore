@@ -30,3 +30,4 @@ __pycache__/
 
 # Criterio privado de la fábrica de ideas
 corpus.jsonl
+ultimos.json
