@@ -27,3 +27,6 @@ dist-ssr
 motion/media/
 motion/.venv/
 __pycache__/
+
+# Criterio privado de la fábrica de ideas
+corpus.jsonl
