@@ -85,7 +85,7 @@ class Cli(unittest.TestCase):
 
     def run_cli(self, *args):
         out = io.StringIO()
-        with contextlib.redirect_stdout(out):
+        with contextlib.redirect_stdout(out), contextlib.redirect_stderr(io.StringIO()):
             code = main([*args, "--dir", self.dir], YouTube(Fake({"a": ["x"]})), NOW)
         return code, out.getvalue()
 
