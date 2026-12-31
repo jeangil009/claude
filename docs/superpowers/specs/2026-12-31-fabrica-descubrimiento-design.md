@@ -15,10 +15,14 @@ otras plataformas. No resuelve retención ni compartidos.
 ## Enfoques considerados
 | Enfoque | A favor | En contra |
 |---|---|---|
-| A. YouTube Data API vía Composio | Sin cuentas ni pagos nuevos | Solo YouTube; cupo diario |
+| A. YouTube Data API | Gratis | Solo YouTube; cupo diario |
 | B. Klint (conector del artículo) | TikTok, Instagram, X y Reddit además | Cuenta nueva; créditos limitados |
 
 Elegido: **A** (decisión del dueño, 2026-12-31).
+
+Cambio propuesto el 2026-12-31, pendiente de aprobación: usar una clave de API propia
+de Google en lugar de la conexión de Composio, porque su cupo es compartido y ese día
+estaba agotado. La clave se guarda como secreto del entorno, nunca en el repositorio.
 
 ## Funcionamiento
 Se activa con "busca ideas".
@@ -53,7 +57,7 @@ También: "guarda este <enlace>" y "muéstrame los sí".
 - El repositorio es público: `corpus.jsonl` **no se versiona** (va en `.gitignore`).
   Su copia maestra está en la carpeta privada de respaldo en Google Drive; se baja al
   empezar y se sube tras las respuestas.
-- Usar siempre la conexión de YouTube de Falla Estructural, indicando la cuenta.
+- Solo se leen datos públicos; no se usa la cuenta del canal.
 - Si el cupo de la API se agota, se informa y se muestra lo ya medido.
 - El enlace y las cifras salen de la API; nada se estima.
 
